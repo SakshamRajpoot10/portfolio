@@ -50,7 +50,7 @@ for f in HTML_FILES:
         if val.startswith(("http://", "https://", "mailto:", "data:", "#")):
             continue
         check(not val.startswith("/"), f"{rel}: root-relative path '{val}' breaks /portfolio/ GitHub Pages prefix")
-        target_path = (f.parent / val.split("#")[0]).resolve()
+        target_path = (f.parent / val.split("#")[0].split("?")[0]).resolve()
         check(target_path.exists(), f"{rel}: broken local target '{val}' -> {target_path}")
 
 # Check JS has no fake "Message Sent!" or Three.js
