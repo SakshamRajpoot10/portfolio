@@ -43,8 +43,8 @@
 | Project / Target | Destination | Exact URL | Method & Result | Publicly Usable? | Final Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Portfolio Prod (Baseline) | GitHub Pages | `https://sakshamrajpoot10.github.io/portfolio/` | Python HTTP `200` | Yes (untouched) | **PASS** |
-| Resume | Google Drive Viewer | `https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing` | Python HTTP `200` + PDF download verified | Yes | **PASS** |
-| GitHub Profile | GitHub Repositories | `https://github.com/SakshamRajpoot10?tab=repositories` | Python HTTP `200` | Yes | **PASS** |
+| Resume | Local Portfolio PDF | `assets/documents/Saksham_Rajpoot_Resume.pdf` | Static check + HTTP `200` on localhost | Yes | **PASS** |
+| GitHub Profile | GitHub | `https://github.com/SakshamRajpoot10` | Python HTTP `200` | Yes | **PASS** |
 | LinkedIn Profile | LinkedIn | `https://www.linkedin.com/in/saksham-rajpoot-38043624b` | Python `HTTP 999` (anti-bot block to automated requests) | Unverified by script (standard LinkedIn bot block) | **UNVERIFIED (Bot-Blocked)** |
 | Sentrix IAM | Source Repo | `https://github.com/SakshamRajpoot10/Sentrix-IAM` | HTTP `200` + Cloned read-only | Yes | **PASS** |
 | StandUp | Source Repo | `https://github.com/SakshamRajpoot10/Growth-Streaks` | HTTP `200` + Cloned read-only | Yes | **PASS** |
@@ -52,7 +52,8 @@
 | StandUp | Privacy Policy | `https://sakshamrajpoot10.github.io/Growth-Streaks/privacy-policy.html` | HTTP `200` | Yes | **PASS** |
 | StandUp | PhonePe Appstore (Live App) | `https://www.phonepeappstore.com/apps/health-and-fitness/standup/com.growthstreaks.standup/?page=details&id=com.growthstreaks.standup` | Chrome `200` — verified live listing (`StandUp: Habit Alarm & Tracker`, 163 MB Verified) | Yes | **PASS** |
 | Cloud Rasoi | Source Repo | `https://github.com/SakshamRajpoot10/Cloud-Rasoi` | HTTP `200` + Cloned read-only | Yes | **PASS** |
-| Cloud Rasoi (Withheld Live Link) | Vercel Preview | `https://cloud-rasoi-nine.vercel.app` | Chrome `404` (`DEPLOYMENT_NOT_FOUND`) | No | **FAIL (404 — omitted from live links)** |
+| Cloud Rasoi | Live Website (Resume Link) | `https://cloud-rasoi-app.vercel.app/` | Chrome `200` — verified live Cloud Rasoi UI | Yes | **PASS** |
+| Cloud Rasoi (Legacy URL) | Vercel Preview | `https://cloud-rasoi-nine.vercel.app` | Chrome `404` (`DEPLOYMENT_NOT_FOUND`) | No | **FAIL (404 — omitted)** |
 | EpiCare | Source Repo | `https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE` | HTTP `200` + Cloned read-only | Yes | **PASS** |
 | LinguaLeap | Source Repo | `https://github.com/SakshamRajpoot10/Lingualeap` | HTTP `200` + Cloned read-only | Yes | **PASS** |
 | LinguaLeap | Live Frontend Demo | `https://lingualeap-learning.vercel.app/` | Chrome `200` + Rendered landing page | Frontend yes (backend DB required for login) | **PASS (Qualified)** |

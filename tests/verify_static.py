@@ -59,8 +59,20 @@ for bad in ["Message Sent!", "THREE", "requestAnimationFrame(animate)", "heroPar
     check(bad not in app_js, f"app.js: contains forbidden legacy code '{bad}'")
 
 # Check required supporting files
-for req in ["robots.txt", "sitemap.xml", "assets/icons/favicon.svg", "assets/profile/saksham-rajpoot.webp", "assets/profile/og-preview.png"]:
+for req in [
+    "robots.txt",
+    "sitemap.xml",
+    "assets/icons/favicon.svg",
+    "assets/profile/saksham-rajpoot.webp",
+    "assets/profile/og-preview.png",
+    "assets/documents/Saksham_Rajpoot_Resume.pdf",
+    "assets/certificates/tap-academy-java-fullstack.webp",
+    "assets/certificates/infoseeds-internship.webp",
+]:
     check((ROOT / req).exists(), f"Missing required asset/file: {req}")
+
+index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+check("?tab=repositories" not in index_html, "index.html: GitHub profile link should be https://github.com/SakshamRajpoot10")
 
 if errors:
     print("STATIC QA FAILED:")

@@ -73,7 +73,7 @@
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
           </svg>
         </button>
-        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+        <a href="../assets/documents/Saksham_Rajpoot_Resume.pdf" target="_blank"
           rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">View Resume</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
           aria-label="Open navigation menu">
@@ -99,7 +99,7 @@
         <li><a href="../index.html#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
       <div class="mobile-drawer-footer">
-        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+        <a href="../assets/documents/Saksham_Rajpoot_Resume.pdf" target="_blank"
           rel="noopener noreferrer" class="btn btn-primary">View Resume</a>
       </div>
     </nav>
@@ -111,18 +111,20 @@
         <a href="../index.html#projects" class="breadcrumb">&larr; Back to Projects</a>
         <div class="project-meta-row" style="margin-bottom: 14px;">
           <span class="project-category">Java Full Stack &middot; Web Development &middot; E-Commerce</span>
-          <span class="status-badge status-info">Verified Locally &middot; Public Preview Offline (404)</span>
+          <span class="status-badge status-success">Live Frontend Demo &amp; Local Stack Verified</span>
         </div>
         <h1 class="case-title">Cloud Rasoi — Cloud Kitchen &amp; Food Ordering Platform</h1>
         <p class="case-lead">
-          A responsive cloud kitchen discovery and ordering web application built with Spring Boot and React + Vite,
-          featuring location-aware Haversine distance badges, dual kitchen/dish search, saved addresses, and cart
-          checkout workflows.
+          A responsive cloud kitchen discovery and ordering web application (Jun &ndash; Aug 2026) built with Spring
+          Boot and React + Vite, featuring location-aware Haversine distance badges, dual kitchen/dish search, saved
+          addresses, and cart checkout workflows.
         </p>
 
         <div class="project-actions" style="border-top: none; padding-top: 0;">
+          <a href="https://cloud-rasoi-app.vercel.app/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-primary">Live Website</a>
           <a href="https://github.com/SakshamRajpoot10/Cloud-Rasoi" target="_blank" rel="noopener noreferrer"
-            class="btn btn-primary">Source Code (GitHub)</a>
+            class="btn btn-secondary">Source Code (GitHub)</a>
         </div>
 
         <div class="case-meta-grid">
@@ -140,7 +142,7 @@
           </div>
           <div class="case-meta-box">
             <span class="fact-label">Deployment Status</span>
-            <span class="fact-value">Render + Vercel configured; public URL returns 404</span>
+            <span class="fact-value">Live frontend on Vercel (cloud-rasoi-app.vercel.app)</span>
           </div>
         </div>
       </div>
@@ -280,11 +282,12 @@
         <article class="case-panel">
           <h2>Known Limitations &amp; Audit Notes</h2>
           <ul class="bullet-list" style="margin-bottom: 0;">
-            <li><strong>Hosted Preview Status:</strong> <code>https://cloud-rasoi-nine.vercel.app</code> currently returns HTTP 404
-              (<code>DEPLOYMENT_NOT_FOUND</code>), so no live public demo link is advertised.</li>
+            <li><strong>Hosted Preview Status:</strong> Live frontend is hosted at
+              <code>https://cloud-rasoi-app.vercel.app/</code> (note: an older URL in repository metadata,
+              <code>cloud-rasoi-nine.vercel.app</code>, returns HTTP 404).</li>
             <li><strong>Persistence Scope:</strong> Default <code>application.yml</code> uses an in-memory H2 database
-              (<code>jdbc:h2:mem:palaisdb</code>), meaning data resets when the server restarts unless <code>SPRING_DATASOURCE_URL</code> is
-              configured to an external database.</li>
+              (<code>jdbc:h2:mem:palaisdb</code>), meaning data resets when the server restarts unless
+              <code>SPRING_DATASOURCE_URL</code> is configured to an external database.</li>
             <li><strong>Automated Tests:</strong> <code>backend/src/test</code> currently contains no automated test classes.</li>
           </ul>
         </article>
@@ -293,7 +296,7 @@
 
     <div class="container case-footer-nav">
       <a href="standup.html" class="btn btn-secondary">&larr; Previous: StandUp</a>
-      <a href="epicare.html" class="btn btn-primary">Next: EpiCare &rarr;</a>
+      <a href="sentrix-iam.html" class="btn btn-primary">Next: Sentrix IAM &rarr;</a>
     </div>
   </main>
 

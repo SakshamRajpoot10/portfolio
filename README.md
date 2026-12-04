@@ -9,16 +9,16 @@ A fast, accessible, static software engineering portfolio built with semantic HT
 
 ## Featured Engineering Case Studies
 
-1. **[Sentrix — Agentic Identity & Access Management](projects/sentrix-iam.html)** ([Source](https://github.com/SakshamRajpoot10/Sentrix-IAM))  
-   Java 21, Spring Boot 3.3, React 19, TypeScript, FastAPI, PostgreSQL, Redis, PyTorch LSTM Autoencoder, Isolation Forest, Docker.
-2. **[StandUp — Habit Alarm & Activity Tracker](projects/standup.html)** ([PhonePe Appstore](https://www.phonepeappstore.com/apps/health-and-fitness/standup/com.growthstreaks.standup/?page=details&id=com.growthstreaks.standup) | [Website](https://sakshamrajpoot10.github.io/Growth-Streaks/) | [Source](https://github.com/SakshamRajpoot10/Growth-Streaks))  
-   React Native, Expo, TypeScript, Kotlin `AlarmManager`, offline-first SQLite (WAL), hardware step counter.
-3. **[Cloud Rasoi — Cloud Kitchen & Food Ordering Platform](projects/cloud-rasoi.html)** ([Source](https://github.com/SakshamRajpoot10/Cloud-Rasoi))  
-   Java 17, Spring Boot 3.2, React 19, Vite, REST APIs, H2 SQL, Haversine distance search.
-4. **[EpiCare — Epilepsy Monitoring System](projects/epicare.html)** ([Source](https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE))  
-   Python, Django, XGBoost / Scikit-learn (UCI EEG benchmark), Java Android client, SQLite.
-5. **[LinguaLeap — Language Learning & Booking Platform](projects/lingualeap.html)** ([Live Demo](https://lingualeap-learning.vercel.app/) | [Source](https://github.com/SakshamRajpoot10/Lingualeap))  
+1. **[LinguaLeap — Language Learning & Booking Platform](projects/lingualeap.html)** ([Live Website](https://lingualeap-learning.vercel.app/) | [Source](https://github.com/SakshamRajpoot10/Lingualeap))  
    React 18, Bootstrap, Node.js, Express.js, MySQL, FullCalendar, Postman (built during Infoseeds internship).
+2. **[StandUp — Habit Alarm & Activity Tracker](projects/standup.html)** ([PhonePe Appstore](https://www.phonepeappstore.com/apps/health-and-fitness/standup/com.growthstreaks.standup/?page=details&id=com.growthstreaks.standup) | [Official Website](https://sakshamrajpoot10.github.io/Growth-Streaks/) | [Source](https://github.com/SakshamRajpoot10/Growth-Streaks))  
+   React Native, Expo, TypeScript, Kotlin `AlarmManager`, offline-first SQLite (WAL), hardware step counter.
+3. **[Cloud Rasoi — Cloud Kitchen & Food Ordering Platform](projects/cloud-rasoi.html)** ([Live Website](https://cloud-rasoi-app.vercel.app/) | [Source](https://github.com/SakshamRajpoot10/Cloud-Rasoi))  
+   Java 17, Spring Boot 3.2, React 19, Vite, REST APIs, H2 SQL, Haversine distance search.
+4. **[Sentrix — Agentic Identity & Access Management](projects/sentrix-iam.html)** ([Source](https://github.com/SakshamRajpoot10/Sentrix-IAM))  
+   Java 21, Spring Boot 3.3, React 19, TypeScript, FastAPI, PostgreSQL, Redis, PyTorch LSTM Autoencoder, Isolation Forest, Docker.
+5. **[EpiCare — Epilepsy Monitoring System](projects/epicare.html)** ([Source](https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE))  
+   Python, Django, XGBoost / Scikit-learn (UCI EEG benchmark), Java Android client, SQLite.
 
 ---
 

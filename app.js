@@ -254,12 +254,14 @@
     triggers.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var img = btn.querySelector('img');
-        if (!img) return;
+        var src = btn.getAttribute('data-src') || (img && (img.currentSrc || img.src));
+        if (!src) return;
+        var altText = btn.getAttribute('data-alt') || (img && img.alt) || '';
         lastTrigger = btn;
-        dialogImg.src = img.currentSrc || img.src;
-        dialogImg.alt = img.alt;
+        dialogImg.src = src;
+        dialogImg.alt = altText;
         if (dialogCaption) {
-          dialogCaption.textContent = btn.getAttribute('data-caption') || img.alt;
+          dialogCaption.textContent = btn.getAttribute('data-caption') || altText;
         }
         if (typeof dialog.showModal === 'function') {
           dialog.showModal();

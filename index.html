@@ -127,8 +127,8 @@
           </svg>
         </button>
 
-        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
-          rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">
+        <a href="assets/documents/Saksham_Rajpoot_Resume.pdf" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary btn-sm nav-resume-btn">
           <span>View Resume</span>
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -161,11 +161,12 @@
         <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
         <li><a href="#about" class="mobile-nav-link">About</a></li>
         <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
         <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
       <div class="mobile-drawer-footer">
-        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
-          rel="noopener noreferrer" class="btn btn-primary">
+        <a href="assets/documents/Saksham_Rajpoot_Resume.pdf" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary">
           View Resume
         </a>
       </div>
@@ -197,8 +198,8 @@
                 <polyline points="12 5 19 12 12 19" />
               </svg>
             </a>
-            <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
-              rel="noopener noreferrer" class="btn btn-secondary">
+            <a href="assets/documents/Saksham_Rajpoot_Resume.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary">
               <span>View Resume</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -207,9 +208,13 @@
                 <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </a>
+            <a href="assets/documents/Saksham_Rajpoot_Resume.pdf" download="Saksham_Rajpoot_Resume.pdf"
+              class="btn btn-ghost">
+              <span>Download Resume</span>
+            </a>
           </div>
           <div class="hero-links">
-            <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/SakshamRajpoot10" target="_blank" rel="noopener noreferrer"
               class="hero-text-link">
               <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path
@@ -252,9 +257,9 @@
           <span class="section-kicker">01 / Featured Work</span>
           <h2 class="section-title" id="projects-heading">Engineering Projects &amp; Case Studies</h2>
           <p class="section-subtitle">
-            Five verified software systems spanning Java Full Stack, AI/ML anomaly detection, offline-first Android
-            engineering, and full-stack web applications. Each card links to an architectural case study and source
-            repository.
+            Five verified software systems spanning full-stack web platforms, offline-first Android engineering, Java
+            backend services, and AI/ML monitoring. Each card links directly to live apps/websites, source code, and an
+            engineering case study.
           </p>
         </div>
 
@@ -270,42 +275,43 @@
         <p class="sr-only" id="filterStatus" aria-live="polite">Showing 5 projects</p>
 
         <div class="projects-grid" id="projectsGrid">
-          <!-- Project 1: Sentrix IAM -->
-          <article class="project-card project-card-featured" data-categories="full-stack ai-ml cybersecurity">
+          <!-- Project 1: LinguaLeap -->
+          <article class="project-card project-card-featured" data-categories="full-stack">
             <div class="project-media">
-              <img src="assets/projects/sentrix/dashboard.webp" width="1200" height="697" loading="lazy"
-                alt="Sentrix Security Console dashboard showing active agents, policies, evaluation activity, and risk index" />
+              <img src="assets/projects/lingualeap/01-homepage.webp" width="1200" height="697" loading="lazy"
+                alt="LinguaLeap language learning homepage showcasing 1-on-1 tutoring navigation and hero layout" />
             </div>
             <div class="project-body">
               <div class="project-meta-row">
-                <span class="project-category">Java Full Stack &middot; AI/ML &middot; Cybersecurity</span>
-                <span class="status-badge status-info">Local / Docker Ready</span>
+                <span class="project-category">Full Stack &middot; Booking System</span>
+                <span class="status-badge status-success">Live Demo Available</span>
               </div>
               <h3 class="project-title">
-                <a href="projects/sentrix-iam.html">Sentrix — Agentic Identity &amp; Access Management</a>
+                <a href="projects/lingualeap.html">LinguaLeap — Language Learning &amp; Booking Platform</a>
               </h3>
               <p class="project-desc">
-                An identity and access management platform designed for autonomous AI agents, combining RBAC/ABAC policy
-                enforcement, behavioral anomaly detection via LSTM Autoencoder and Isolation Forest, and real-time
-                WebSocket monitoring.
+                A role-based 1-on-1 language tutoring and slot-booking platform built during my Infoseeds internship,
+                featuring dedicated Student, Teacher, and Admin portals, calendar scheduling, study materials, and
+                MySQL-backed REST APIs.
               </p>
               <p class="project-dist-note">
-                <strong>Deployment status:</strong> Docker Compose &amp; Render Blueprint configured; public live demo
-                unavailable.
+                <strong>Live Website:</strong> Publicly accessible on Vercel; Express/MySQL backend supports full
+                authenticated scheduling workflows.
               </p>
               <ul class="tag-list" aria-label="Primary technologies">
-                <li class="tag">Java 21</li>
-                <li class="tag">Spring Boot</li>
-                <li class="tag">React 19</li>
-                <li class="tag">FastAPI</li>
-                <li class="tag">PostgreSQL</li>
-                <li class="tag">Redis</li>
-                <li class="tag">PyTorch</li>
+                <li class="tag">React</li>
+                <li class="tag">Bootstrap</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Postman</li>
               </ul>
               <div class="project-actions">
-                <a href="projects/sentrix-iam.html" class="btn btn-primary btn-sm">View Case Study</a>
-                <a href="https://github.com/SakshamRajpoot10/Sentrix-IAM" target="_blank" rel="noopener noreferrer"
-                  class="btn btn-secondary btn-sm">Source Code</a>
+                <a href="projects/lingualeap.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://lingualeap-learning.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Live Website</a>
+                <a href="https://github.com/SakshamRajpoot10/Lingualeap" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm">Source Code</a>
               </div>
             </div>
           </article>
@@ -370,19 +376,19 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-category">Java Full Stack &middot; E-Commerce</span>
-                <span class="status-badge status-info">Local Stack Verified</span>
+                <span class="status-badge status-success">Live Demo Available</span>
               </div>
               <h3 class="project-title">
                 <a href="projects/cloud-rasoi.html">Cloud Rasoi — Cloud Kitchen &amp; Food Ordering Platform</a>
               </h3>
               <p class="project-desc">
-                A responsive cloud kitchen discovery and ordering application featuring Haversine distance calculation,
-                dual kitchen/dish search, Veg/Non-Veg filtering, saved delivery addresses, and cart-to-checkout order
-                workflows.
+                A responsive cloud kitchen discovery and ordering application (Jun &ndash; Aug 2026) featuring
+                Haversine distance calculation, dual kitchen/dish search, Veg/Non-Veg filtering, saved delivery
+                addresses, and cart-to-checkout order workflows.
               </p>
               <p class="project-dist-note">
-                <strong>Deployment status:</strong> Verified locally with Spring Boot &amp; H2 SQL; configured Vercel
-                preview URL currently returns 404.
+                <strong>Deployment status:</strong> Live frontend hosted on Vercel; backend uses Spring Boot with H2
+                SQL in-memory database defaults.
               </p>
               <ul class="tag-list" aria-label="Primary technologies">
                 <li class="tag">Java 17</li>
@@ -394,13 +400,55 @@
               </ul>
               <div class="project-actions">
                 <a href="projects/cloud-rasoi.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://cloud-rasoi-app.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Live Website</a>
                 <a href="https://github.com/SakshamRajpoot10/Cloud-Rasoi" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Sentrix IAM -->
+          <article class="project-card" data-categories="full-stack ai-ml cybersecurity">
+            <div class="project-media">
+              <img src="assets/projects/sentrix/dashboard.webp" width="1200" height="697" loading="lazy"
+                alt="Sentrix Security Console dashboard showing active agents, policies, evaluation activity, and risk index" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Java Full Stack &middot; AI/ML &middot; Cybersecurity</span>
+                <span class="status-badge status-info">Local / Docker Ready</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/sentrix-iam.html">Sentrix — Agentic Identity &amp; Access Management</a>
+              </h3>
+              <p class="project-desc">
+                An identity and access management platform designed for autonomous AI agents, combining RBAC/ABAC policy
+                enforcement, behavioral anomaly detection via LSTM Autoencoder and Isolation Forest, and real-time
+                WebSocket monitoring.
+              </p>
+              <p class="project-dist-note">
+                <strong>Deployment status:</strong> Docker Compose &amp; Render Blueprint configured; public live demo
+                unavailable.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">Java 21</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">React 19</li>
+                <li class="tag">FastAPI</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Redis</li>
+                <li class="tag">PyTorch</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/sentrix-iam.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/SakshamRajpoot10/Sentrix-IAM" target="_blank" rel="noopener noreferrer"
                   class="btn btn-secondary btn-sm">Source Code</a>
               </div>
             </div>
           </article>
 
-          <!-- Project 4: EpiCare -->
+          <!-- Project 5: EpiCare -->
           <article class="project-card" data-categories="ai-ml iot mobile">
             <div class="project-media">
               <img src="assets/projects/epicare/roc-curve.webp" width="1200" height="774" loading="lazy"
@@ -415,9 +463,9 @@
                 <a href="projects/epicare.html">EpiCare — Epilepsy Monitoring System</a>
               </h3>
               <p class="project-desc">
-                An academic epilepsy monitoring prototype pairing an Android Java client, a Python Django prediction web
-                portal, and ML classifiers evaluated on 11,500 UCI EEG segments (98.18% validation accuracy with XGBoost
-                after resampling).
+                An academic epilepsy monitoring prototype (Jan &ndash; Mar 2025) pairing an Android Java client, a
+                Python Django prediction web portal, and ML classifiers evaluated on 11,500 UCI EEG segments (98.18%
+                validation accuracy with XGBoost after resampling).
               </p>
               <p class="project-dist-note">
                 <strong>Scope note:</strong> Experimental ML benchmark on UCI EEG data; not clinically validated or
@@ -438,47 +486,6 @@
               </div>
             </div>
           </article>
-
-          <!-- Project 5: LinguaLeap -->
-          <article class="project-card" data-categories="full-stack">
-            <div class="project-media">
-              <img src="assets/projects/lingualeap/01-homepage.webp" width="1200" height="697" loading="lazy"
-                alt="LinguaLeap language learning homepage showcasing 1-on-1 tutoring navigation and hero layout" />
-            </div>
-            <div class="project-body">
-              <div class="project-meta-row">
-                <span class="project-category">Full Stack &middot; Booking System</span>
-                <span class="status-badge status-success">Live Frontend Demo</span>
-              </div>
-              <h3 class="project-title">
-                <a href="projects/lingualeap.html">LinguaLeap — Language Learning &amp; Booking Platform</a>
-              </h3>
-              <p class="project-desc">
-                A role-based 1-on-1 language tutoring and slot-booking platform built during my Infoseeds internship,
-                featuring dedicated Student, Teacher, and Admin portals, calendar scheduling, study materials, and
-                MySQL-backed REST APIs.
-              </p>
-              <p class="project-dist-note">
-                <strong>Deployment status:</strong> React frontend live on Vercel; Express/MySQL backend requires active
-                hosted DB configuration for login flows.
-              </p>
-              <ul class="tag-list" aria-label="Primary technologies">
-                <li class="tag">React</li>
-                <li class="tag">Bootstrap</li>
-                <li class="tag">Node.js</li>
-                <li class="tag">Express.js</li>
-                <li class="tag">MySQL</li>
-                <li class="tag">Postman</li>
-              </ul>
-              <div class="project-actions">
-                <a href="projects/lingualeap.html" class="btn btn-primary btn-sm">View Case Study</a>
-                <a href="https://lingualeap-learning.vercel.app/" target="_blank" rel="noopener noreferrer"
-                  class="btn btn-secondary btn-sm">Live Demo</a>
-                <a href="https://github.com/SakshamRajpoot10/Lingualeap" target="_blank" rel="noopener noreferrer"
-                  class="btn btn-ghost btn-sm">Source Code</a>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -490,7 +497,7 @@
           <span class="section-kicker">02 / Technical Expertise</span>
           <h2 class="section-title" id="skills-heading">Engineering Stack &amp; Core Foundations</h2>
           <p class="section-subtitle">
-            Skills grounded directly in my verified resume, academic coursework, and shipped project repositories.
+            Skills grounded directly in my verified resume, training certifications, and project repositories.
           </p>
         </div>
 
@@ -506,10 +513,8 @@
               <li class="tag">REST APIs</li>
               <li class="tag">JPA / Hibernate</li>
               <li class="tag">Node.js / Express</li>
-              <li class="tag">Django</li>
-              <li class="tag">Maven &amp; Gradle</li>
             </ul>
-            <p class="skill-evidence">Demonstrated in: Sentrix IAM, Cloud Rasoi, LinguaLeap, EpiCare</p>
+            <p class="skill-evidence">Demonstrated in: Sentrix IAM, Cloud Rasoi, LinguaLeap</p>
           </article>
 
           <article class="skill-card">
@@ -522,9 +527,8 @@
               <li class="tag">JavaScript (ES6+)</li>
               <li class="tag">TypeScript</li>
               <li class="tag">React</li>
-              <li class="tag">Vite</li>
             </ul>
-            <p class="skill-evidence">Demonstrated in: Portfolio, Sentrix IAM, Cloud Rasoi, LinguaLeap</p>
+            <p class="skill-evidence">Demonstrated in: LinguaLeap, Cloud Rasoi, Sentrix IAM, Portfolio</p>
           </article>
 
           <article class="skill-card">
@@ -535,11 +539,8 @@
               <li class="tag">SQL</li>
               <li class="tag">MySQL</li>
               <li class="tag">PostgreSQL</li>
-              <li class="tag">SQLite</li>
-              <li class="tag">H2</li>
-              <li class="tag">Redis</li>
             </ul>
-            <p class="skill-evidence">Demonstrated in: Sentrix IAM, StandUp, Cloud Rasoi, LinguaLeap</p>
+            <p class="skill-evidence">Demonstrated in: LinguaLeap, Sentrix IAM, Tap Academy Training</p>
           </article>
 
           <article class="skill-card">
@@ -586,6 +587,19 @@
             </ul>
             <p class="skill-evidence">Verified across B.Tech CSE curriculum and CI/CD project pipelines</p>
           </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">AI Development Tools</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Google Antigravity</li>
+              <li class="tag">Gemini</li>
+              <li class="tag">Claude</li>
+              <li class="tag">GitHub Copilot</li>
+            </ul>
+            <p class="skill-evidence">Used for AI-assisted workflow acceleration in mobile and web builds (e.g., StandUp)</p>
+          </article>
         </div>
       </div>
     </section>
@@ -595,9 +609,9 @@
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">03 / Experience</span>
-          <h2 class="section-title" id="experience-heading">Professional Experience</h2>
+          <h2 class="section-title" id="experience-heading">Internships &amp; Intensive Training</h2>
           <p class="section-subtitle">
-            Verified industrial training and software development experience.
+            Verified software engineering training and industrial internship experience.
           </p>
         </div>
 
@@ -605,17 +619,61 @@
           <article class="experience-card">
             <div class="experience-header">
               <div>
-                <h3 class="experience-role">Full Stack Developer Intern</h3>
-                <p class="experience-org">Infoseeds &middot; Summer Industrial Training Program</p>
+                <h3 class="experience-role">Java Full Stack Web Development — Training &amp; Internship Program</h3>
+                <p class="experience-org">Tap Academy &middot; Reg. No: TAAPR26007 &middot; Cert. No: 17965</p>
               </div>
               <div class="experience-meta">
-                <span class="mono">Jun 2024 &ndash; Aug 2024</span>
+                <span class="mono">Completed Nov 7, 2026</span>
+                <span>Java Full Stack Program</span>
+              </div>
+            </div>
+            <p class="experience-summary">
+              Completed intensive full-stack engineering training centered on enterprise Java backend services,
+              ORM persistence, relational database modeling, and modern frontend development.
+            </p>
+            <ul class="bullet-list">
+              <li>Completed end-to-end technical training across <strong>Java</strong>, <strong>Spring / Spring Boot</strong>,
+                <strong>Hibernate</strong>, <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>,
+                <strong>React</strong>, and <strong>MySQL</strong>.</li>
+              <li>Built and tested RESTful backend APIs, layered service/repository architectures, and responsive client
+                interfaces.</li>
+              <li>Applied the full-stack curriculum in building <strong>Cloud Rasoi</strong> (Jun &ndash; Aug 2026) with
+                Spring Boot, React, and SQL persistence.</li>
+            </ul>
+            <div class="exp-footer-row">
+              <ul class="tag-list" aria-label="Technologies covered at Tap Academy" style="margin-bottom: 0;">
+                <li class="tag">Java</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">Hibernate</li>
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">React</li>
+                <li class="tag">MySQL</li>
+              </ul>
+              <button type="button" class="btn btn-secondary btn-sm gallery-trigger"
+                data-src="assets/certificates/tap-academy-java-fullstack.webp"
+                data-alt="Tap Academy Certificate of Completion in Java Full Stack Web Development for Saksham Rajpoot (Cert No 17965, Reg No TAAPR26007, dated 07-11-2026)"
+                data-caption="Tap Academy — Certificate of Completion (Java Full Stack Web Development, Reg. No: TAAPR26007, Cert. No: 17965, 07-11-2026)">
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role">Full Stack Developer Intern</h3>
+                <p class="experience-org">Infoseeds &middot; Summer Industrial Training Program (ID: info/j-in0a024/6)</p>
+              </div>
+              <div class="experience-meta">
+                <span class="mono">Jun 27, 2024 &ndash; Aug 10, 2024</span>
                 <span>Delhi, India</span>
               </div>
             </div>
             <p class="experience-summary">
-              Completed practical full-stack web development training (June 27 &ndash; August 10, 2024), building and
-              testing the LinguaLeap language tutoring and booking web platform in an agile team environment.
+              Completed summer practical full-stack web development internship (certificate issued August 27, 2024),
+              developing and testing the LinguaLeap language tutoring and booking web platform in an agile team.
             </p>
             <ul class="bullet-list">
               <li>Developed <strong>LinguaLeap</strong>, a full-stack language class booking application supporting
@@ -627,15 +685,23 @@
               <li>Served as <strong>Scrum Master</strong> for the development team, coordinating sprint tasks and
                 progress tracking in Jira and GitHub.</li>
             </ul>
-            <ul class="tag-list" aria-label="Technologies used during internship">
-              <li class="tag">React.js</li>
-              <li class="tag">Node.js</li>
-              <li class="tag">Express.js</li>
-              <li class="tag">MySQL</li>
-              <li class="tag">Axios</li>
-              <li class="tag">Postman</li>
-              <li class="tag">Jira</li>
-            </ul>
+            <div class="exp-footer-row">
+              <ul class="tag-list" aria-label="Technologies used during Infoseeds internship" style="margin-bottom: 0;">
+                <li class="tag">React.js</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Axios</li>
+                <li class="tag">Postman</li>
+                <li class="tag">Jira</li>
+              </ul>
+              <button type="button" class="btn btn-secondary btn-sm gallery-trigger"
+                data-src="assets/certificates/infoseeds-internship.webp"
+                data-alt="Infoseeds Proficiency Certificate for Saksham Rajpoot covering practical training from 27 June 2024 to 10 August 2024 (ID: info/j-in0a024/6)"
+                data-caption="Infoseeds — Proficiency Certificate (27 Jun 2024 – 10 Aug 2024, Delhi, India, ID: info/j-in0a024/6)">
+                View Certificate
+              </button>
+            </div>
           </article>
         </div>
       </div>
@@ -656,10 +722,11 @@
               focused on Java Full Stack development, backend API design, and practical user-facing software.
             </p>
             <p>
-              My recent engineering work spans multi-service backend architectures using Spring Boot, PostgreSQL, and
-              Redis (<strong>Sentrix IAM</strong>, <strong>Cloud Rasoi</strong>), native-bridged offline-first Android
-              development in Kotlin and React Native (<strong>StandUp</strong>), and machine learning integration in
-              Python (<strong>FastAPI</strong>, <strong>XGBoost</strong>, <strong>PyTorch</strong>).
+              My recent engineering work spans full-stack web platforms using Java, Spring Boot, React, Node.js, and
+              relational databases (<strong>LinguaLeap</strong>, <strong>Cloud Rasoi</strong>, <strong>Sentrix IAM</strong>),
+              native-bridged offline-first Android development in Kotlin and React Native (<strong>StandUp</strong>),
+              and machine learning integration in Python (<strong>FastAPI</strong>, <strong>XGBoost</strong>,
+              <strong>PyTorch</strong>).
             </p>
             <p>
               Alongside software development, I have led student teams as an internship Scrum Master and served as Chief
@@ -721,8 +788,27 @@
         </div>
 
         <div id="certifications" style="margin-top: 48px;">
-          <h3 class="section-title" style="font-size: 22px; margin-bottom: 18px;">Verified Training Credentials</h3>
+          <h3 class="section-title" style="font-size: 22px; margin-bottom: 18px;">Verified Training &amp; Internship
+            Certificates</h3>
           <div class="credentials-grid">
+            <article class="credential-card">
+              <div class="credential-top">
+                <span class="credential-date">Issued Nov 7, 2026</span>
+                <span class="mono" style="font-size: 12px; color: var(--muted);">Cert: 17965 &middot; Reg:
+                  TAAPR26007</span>
+              </div>
+              <h4 class="credential-title">Java Full Stack Web Development — Certificate of Completion</h4>
+              <p class="credential-org">Tap Academy</p>
+              <p class="credential-detail">Completed training across Java, Spring, Hibernate, HTML5, CSS3, JavaScript,
+                React, and MySQL.</p>
+              <button type="button" class="cert-thumb-btn gallery-trigger"
+                data-caption="Tap Academy — Certificate of Completion (Java Full Stack Web Development, Reg. No: TAAPR26007, Cert. No: 17965, 07-11-2026)">
+                <img src="assets/certificates/tap-academy-java-fullstack.webp" width="1200" height="855" loading="lazy"
+                  alt="Tap Academy Certificate of Completion in Java Full Stack Web Development for Saksham Rajpoot" />
+                <span class="cert-thumb-caption">Click to enlarge certificate</span>
+              </button>
+            </article>
+
             <article class="credential-card">
               <div class="credential-top">
                 <span class="credential-date">Issued Aug 27, 2024</span>
@@ -732,6 +818,12 @@
               <p class="credential-org">Infoseeds (Delhi, India)</p>
               <p class="credential-detail">Practical summer industrial training completed June 27 &ndash; August 10,
                 2024 covering React.js, Node.js, and MySQL.</p>
+              <button type="button" class="cert-thumb-btn gallery-trigger"
+                data-caption="Infoseeds — Proficiency Certificate (27 Jun 2024 – 10 Aug 2024, Delhi, India, ID: info/j-in0a024/6)">
+                <img src="assets/certificates/infoseeds-internship.webp" width="768" height="1024" loading="lazy"
+                  alt="Infoseeds Proficiency Certificate for Saksham Rajpoot covering training from 27 June 2024 to 10 August 2024" />
+                <span class="cert-thumb-caption">Click to enlarge certificate</span>
+              </button>
             </article>
           </div>
         </div>
@@ -780,7 +872,7 @@
               <p>Inspect source repositories, resume history, and work updates.</p>
             </div>
             <div class="channel-list">
-              <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
+              <a href="https://github.com/SakshamRajpoot10" target="_blank" rel="noopener noreferrer"
                 class="channel-link">
                 <span class="channel-left">
                   <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -831,6 +923,7 @@
             <li><a href="#experience">Experience</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -841,6 +934,16 @@
       </div>
     </div>
   </footer>
+
+  <dialog id="screenshotDialog" class="lightbox-dialog" aria-labelledby="lightboxCaption">
+    <div class="lightbox-header">
+      <span id="lightboxCaption" class="lightbox-caption">Certificate preview</span>
+      <button type="button" class="btn btn-ghost btn-sm" id="lightboxClose" aria-label="Close certificate preview">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
+    </div>
+  </dialog>
 
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
     <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"

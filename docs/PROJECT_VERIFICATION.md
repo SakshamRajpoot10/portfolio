@@ -42,7 +42,7 @@ All three new reference repositories (`Sentrix-IAM`, `Growth-Streaks`, `Cloud-Ra
 
 ## 3. Cloud Rasoi — Cloud Kitchen & Food Ordering Platform
 **Repository:** `https://github.com/SakshamRajpoot10/Cloud-Rasoi`  
-**Live URL Status:** `https://cloud-rasoi-nine.vercel.app` returned **HTTP 404 (`DEPLOYMENT_NOT_FOUND`)** on Dec 4, 2026.
+**Live URL Status:** `https://cloud-rasoi-app.vercel.app/` (from Saksham's updated resume PDF) verified **HTTP 200** in Chrome, rendering the Cloud Rasoi ordering interface (`Cloud Rasoi | Premium Cloud Kitchens & Food Ordering`). Note: an older URL in GitHub repository metadata (`https://cloud-rasoi-nine.vercel.app`) returned HTTP 404 (`DEPLOYMENT_NOT_FOUND`).
 
 | Feature | README Claim | Source Path | Implementation Evidence | Test Evidence | Deployment Evidence | Status | Approved Portfolio Wording |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -67,5 +67,6 @@ All three new reference repositories (`Sentrix-IAM`, `Growth-Streaks`, `Cloud-Ra
 ---
 
 ## 6. Resume, Experience & Education Verification
-- **Resume (`drive.google.com`):** Verified B.Tech CSE (2021–2025) at Hindustan College of Science and Technology with **CGPA 6.1**, Senior Secondary (XII) 80%, Infoseeds Full Stack Intern (Jun 2024 – Aug 2024), Scrum Master role, and Chief Organizer for Gyan Jyoti 2024.
-- **Training Report Discrepancy Logged:** `D:\PROJECTS\INTERNSHIP Project\Intenship Reports\Saksham Rajpoot Industrial_report.pdf` includes a signed, stamped **Infoseeds** Proficiency Certificate (`ID: info/j-in0a024/6`, Jun 27 – Aug 10, 2024, issued Aug 27, 2024), matching Saksham's resume. A separate `Saksham Rajpoot PROJECT_REPORT.pdf` references "BCS" (Jul 2024). Per verification policy, only the **Infoseeds** internship and certificate verified across both the resume and signed certificate are published; the conflicting "BCS" entry is omitted.
+- **Updated Resume (`assets/documents/Saksham_Rajpoot_Resume.pdf`):** Verified B.Tech CSE (2021–2025) at Hindustan College of Science and Technology with **CGPA 6.1**, Senior Secondary (XII) 80%, LinguaLeap (Live Link), EpiCare (Jan–Mar 2025), Cloud Rasoi (Jun–Aug 2026, Live `cloud-rasoi-app.vercel.app`), Infoseeds Full Stack Intern (Jun–Aug 2024), Scrum Master role, and Chief Organizer for Gyan Jyoti 2024.
+- **Tap Academy Training & Internship Certificate (`assets/certificates/tap-academy-java-fullstack.webp`):** Verified from `Saksham Rajpoot - TAAPR26007.pdf` — Certificate of Completion (`Cert. No: 17965`, `Reg. No: TAAPR26007`, dated `07-11-2026`) for **Java Full Stack Web Development** covering Java, Spring, Hibernate, HTML5, CSS3, JavaScript, React, and MySQL, signed by CEO Rohit Ravinder.
+- **Infoseeds Proficiency Certificate (`assets/certificates/infoseeds-internship.webp`):** Verified signed and stamped certificate (`ID: info/j-in0a024/6`, Jun 27 – Aug 10, 2024, issued Aug 27, 2024, Delhi) covering React.js, Node.js, and MySQL. (Note: a separate academic `PROJECT_REPORT.pdf` referenced "BCS"; withheld per verification policy.)
