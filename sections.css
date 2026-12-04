@@ -148,6 +148,13 @@
   color: var(--muted);
 }
 
+.project-date-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-text);
+}
+
 .project-title {
   font-size: 20px;
   margin-bottom: 10px;
