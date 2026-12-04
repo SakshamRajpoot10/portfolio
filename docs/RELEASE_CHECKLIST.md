@@ -20,7 +20,7 @@
 
 ### Technical Documentation Review
 - All 5 repositories audited against manifests, backend controllers, ML notebooks, and deployment configs.
-- Honest status disclosures included: Sentrix IAM (no live URL; React 19 vs README React 18 discrepancy), StandUp (PhonePe Appstore under review; no raw APKs), Cloud Rasoi (H2 in-memory default; Vercel preview 404), EpiCare (experimental UCI EEG validation accuracy, non-clinical disclaimer, Django vs README note), LinguaLeap (live Vercel frontend, Express/MySQL backend note).
+- Honest status disclosures included: Sentrix IAM (no live URL; React 19 vs README React 18 discrepancy), StandUp (live on PhonePe Appstore + official website; no raw APKs), Cloud Rasoi (H2 in-memory default; Vercel preview 404), EpiCare (experimental UCI EEG validation accuracy, non-clinical disclaimer, Django vs README note), LinguaLeap (live Vercel frontend, Express/MySQL backend note).
 - Verified Infoseeds internship (`Jun 2024 – Aug 2024`, Certificate ID `info/j-in0a024/6`) and B.Tech CSE CGPA `6.1` against resume and signed Industrial Training Report; conflicting BCS report reference withheld per verification policy.
 
 ### QA & Accessibility Engineer Review

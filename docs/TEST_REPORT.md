@@ -50,7 +50,7 @@
 | StandUp | Source Repo | `https://github.com/SakshamRajpoot10/Growth-Streaks` | HTTP `200` + Cloned read-only | Yes | **PASS** |
 | StandUp | Official Website | `https://sakshamrajpoot10.github.io/Growth-Streaks/` | Chrome `200` + Rendered UI verified | Yes | **PASS** |
 | StandUp | Privacy Policy | `https://sakshamrajpoot10.github.io/Growth-Streaks/privacy-policy.html` | HTTP `200` | Yes | **PASS** |
-| StandUp (Withheld Download) | PhonePe Appstore | `https://www.phonepeappstore.com/apps/com.growthstreaks.standup` | Chrome `200` — generic placeholder page (`COM.GROWTHSTREAKS.STANDUP`) | Not yet published (Under Review) | **UNDER REVIEW (No fake download button)** |
+| StandUp | PhonePe Appstore (Live App) | `https://www.phonepeappstore.com/apps/health-and-fitness/standup/com.growthstreaks.standup/?page=details&id=com.growthstreaks.standup` | Chrome `200` — verified live listing (`StandUp: Habit Alarm & Tracker`, 163 MB Verified) | Yes | **PASS** |
 | Cloud Rasoi | Source Repo | `https://github.com/SakshamRajpoot10/Cloud-Rasoi` | HTTP `200` + Cloned read-only | Yes | **PASS** |
 | Cloud Rasoi (Withheld Live Link) | Vercel Preview | `https://cloud-rasoi-nine.vercel.app` | Chrome `404` (`DEPLOYMENT_NOT_FOUND`) | No | **FAIL (404 — omitted from live links)** |
 | EpiCare | Source Repo | `https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE` | HTTP `200` + Cloned read-only | Yes | **PASS** |

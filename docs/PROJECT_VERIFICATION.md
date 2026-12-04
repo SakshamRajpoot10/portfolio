@@ -26,7 +26,7 @@ All three new reference repositories (`Sentrix-IAM`, `Growth-Streaks`, `Cloud-Ra
 ## 2. StandUp — Habit Alarm & Activity Tracker
 **Repository:** `https://github.com/SakshamRajpoot10/Growth-Streaks`  
 **Official Website:** `https://sakshamrajpoot10.github.io/Growth-Streaks/` (HTTP 200 Verified)  
-**PhonePe Appstore URL:** `https://www.phonepeappstore.com/apps/com.growthstreaks.standup` (Renders generic placeholder page; app submitted Nov 22, 2026 and still under review; `APP_STORE_URL` in `docs/index.html` is `""`).
+**PhonePe Appstore Live App Listing:** `https://www.phonepeappstore.com/apps/health-and-fitness/standup/com.growthstreaks.standup/?page=details&id=com.growthstreaks.standup` (Chrome 200 Verified — live listing titled `StandUp: Habit Alarm & Tracker`, Saksham Rajpoot, 4.0 ratings, 163 MB, Verified; note that the older README path `/apps/com.growthstreaks.standup` and empty `APP_STORE_URL` in `Growth-Streaks/docs/index.html` were out of date relative to the live store listing).
 
 | Feature | README Claim | Source Path | Implementation Evidence | Test Evidence | Deployment Evidence | Status | Approved Portfolio Wording |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
