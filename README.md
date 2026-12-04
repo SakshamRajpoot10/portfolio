@@ -1,90 +1,94 @@
-# Saksham Rajpoot | Full Stack Web Developer Portfolio
+# Saksham Rajpoot | Software Developer & Java Full Stack Portfolio
 
-## 🚀 Live Demo
-[[Link to Live Portfolio ](https://sakshamrajpoot10.github.io/portfolio/)]
+> **Live Production Site (Unchanged Baseline):** [https://sakshamrajpoot10.github.io/portfolio/](https://sakshamrajpoot10.github.io/portfolio/)  
+> **Local Development Branch:** `redesign/professional-portfolio-local`
 
-![Portfolio Preview](./Images/1.png)
-
-Welcome to the repository for my personal portfolio website. This project showcases my skills, projects, education, and professional experience as an aspiring Software Developer specializing in Java Full Stack Web Development.
-
-## 🌟 Features
-
-- **Immersive 3D Background**: Utilizes Three.js for an interactive and visually appealing background.
-- **Modern UI/UX**: Designed with modern aesthetics, featuring glassmorphism, smooth scroll animations, and a custom interactive cursor.
-- **Fully Responsive**: Optimized for all devices, from mobile phones to large desktop screens, with a dedicated mobile menu.
-- **Theme Toggling**: Includes a smooth dark/light mode toggle for better user accessibility and preference.
-- **Dynamic Sections**: Features dedicated sections for About, Skills, Projects, Education, and a Contact form.
-
-
-
-## 📸 Screenshots
-
-*(Note: The following are screenshots of the portfolio)*
-
-### 1. Home
-![Home](./Images/1.png)
-
-### 2. About
-![About](./Images/2.png)
-
-### 3. Skills
-![Skills](./Images/3.png)
-
-### 4. Projects
-![Projects](./Images/4.png)
-
-### 5. Education
-![Education](./Images/5.png)
-
-### 6. Contact
-![Contact](./Images/6.png)
-
-### 7. Footer
-![Footer](./Images/7.png)
-
-## 🛠️ Technologies Used
-
-**Frontend:**
-- HTML5
-- CSS3 (Vanilla CSS, custom properties, animations)
-- JavaScript (ES6+)
-- Three.js (For 3D background particle effects)
-
-**Icons & Fonts:**
-- FontAwesome (Icons)
-- Google Fonts (Inter, Space Grotesk, JetBrains Mono)
-
-## 📂 Project Structure
-
-```text
-├── index.html       # Main HTML document
-├── base.css         # Global styles and CSS variables
-├── layout.css       # Layout styles (Navbar, Footer, Grids)
-├── sections.css     # Styles for specific sections (Hero, About, Projects)
-├── styles.css       # Main stylesheet that imports other CSS files
-├── app.js           # JavaScript logic (Three.js setup, animations, UI interactions)
-└── README.md        # Project documentation
-```
-
-## ⚙️ Getting Started
-
-To run this project locally:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/SakshamRajpoot10/portfolio.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd portfolio
-   ```
-3. Open `index.html` in your browser. For the best experience (especially for running Three.js without cross-origin issues), it is recommended to use a local development server like the "Live Server" extension in VS Code.
-
-## 📫 Contact
-
-- **Email:** sakshamrajpoot094@gmail.com
-- **LinkedIn:** [Saksham Rajpoot](https://www.linkedin.com/in/saksham-rajpoot-38043624b)
-- **GitHub:** [SakshamRajpoot10](https://github.com/SakshamRajpoot10)
+A fast, accessible, static software engineering portfolio built with semantic HTML5, modular CSS design tokens, and vanilla JavaScript. Designed for GitHub Pages compatibility under the `/portfolio/` base path with zero build-tool overhead and zero third-party runtime animation libraries.
 
 ---
-*Crafted with ❤️ by Saksham Rajpoot*
+
+## Featured Engineering Case Studies
+
+1. **[Sentrix — Agentic Identity & Access Management](projects/sentrix-iam.html)** ([Source](https://github.com/SakshamRajpoot10/Sentrix-IAM))  
+   Java 21, Spring Boot 3.3, React 19, TypeScript, FastAPI, PostgreSQL, Redis, PyTorch LSTM Autoencoder, Isolation Forest, Docker.
+2. **[StandUp — Habit Alarm & Activity Tracker](projects/standup.html)** ([Website](https://sakshamrajpoot10.github.io/Growth-Streaks/) | [Source](https://github.com/SakshamRajpoot10/Growth-Streaks))  
+   React Native, Expo, TypeScript, Kotlin `AlarmManager`, offline-first SQLite (WAL), hardware step counter.
+3. **[Cloud Rasoi — Cloud Kitchen & Food Ordering Platform](projects/cloud-rasoi.html)** ([Source](https://github.com/SakshamRajpoot10/Cloud-Rasoi))  
+   Java 17, Spring Boot 3.2, React 19, Vite, REST APIs, H2 SQL, Haversine distance search.
+4. **[EpiCare — Epilepsy Monitoring System](projects/epicare.html)** ([Source](https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE))  
+   Python, Django, XGBoost / Scikit-learn (UCI EEG benchmark), Java Android client, SQLite.
+5. **[LinguaLeap — Language Learning & Booking Platform](projects/lingualeap.html)** ([Live Demo](https://lingualeap-learning.vercel.app/) | [Source](https://github.com/SakshamRajpoot10/Lingualeap))  
+   React 18, Bootstrap, Node.js, Express.js, MySQL, FullCalendar, Postman (built during Infoseeds internship).
+
+---
+
+## Architecture & Project Structure
+
+```text
+Portfolio/
+├── index.html                  # Main portfolio page (semantic HTML5 + JSON-LD)
+├── base.css                    # Design tokens (light/dark), reset, typography, a11y primitives
+├── layout.css                  # Sticky header, mobile drawer, hero, footer, back-to-top
+├── sections.css                # Projects, skills, experience, about, education, contact, case studies
+├── styles.css                  # Legacy manifest note (HTML links base/layout/sections directly)
+├── app.js                      # Theme toggle, mobile drawer, scrollspy, filters, copy-email, lightbox
+├── robots.txt                  # Search engine crawl directives
+├── sitemap.xml                 # Production route sitemap
+├── assets/
+│   ├── icons/favicon.svg       # Lightweight SVG monogram favicon
+│   ├── profile/                # Optimized WebP portrait and Open Graph preview
+│   └── projects/               # Optimized WebP application screenshots per project
+├── projects/
+│   ├── sentrix-iam.html
+│   ├── standup.html
+│   ├── cloud-rasoi.html
+│   ├── epicare.html
+│   └── lingualeap.html
+├── docs/
+│   ├── PORTFOLIO_AUDIT.md
+│   ├── RESEARCH_REFERENCES.md
+│   ├── PROJECT_VERIFICATION.md
+│   ├── TEST_REPORT.md
+│   └── RELEASE_CHECKLIST.md
+└── tests/
+    └── verify_static.py        # Zero-dependency HTML/asset/link/path verifier
+```
+
+---
+
+## Key Engineering & Accessibility Improvements
+
+- **Removed 3D / Visual Bloat:** Completely removed Three.js (`123.6 KB`), WebGL rendering loops, CSS particle generators, preloader delays, typing loops, rotating rings, and FontAwesome (`~292 KB`).
+- **Accessibility (WCAG 2.2 AA Target):** Added `<main>` landmark, skip-to-content link, `focus-visible` indicators, `aria-expanded` / `Escape` mobile drawer handling, native `<dialog>` screenshot lightbox, `prefers-reduced-motion` support, and verified contrast across light and dark themes.
+- **Truthful Contact Workflow:** Replaced the deceptive fake form submission handler with direct email copy-to-clipboard (`aria-live` feedback) and `mailto:` composition alongside GitHub and LinkedIn links.
+- **GitHub Pages `/portfolio/` Compatibility:** All internal routes and asset paths resolve cleanly using relative paths under both `/` and `/portfolio/`.
+
+---
+
+## Local Development & Verification
+
+1. Start a local static server from the repository root:
+   ```bash
+   python -m http.server 8080 --bind 127.0.0.1
+   ```
+   Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
+
+2. Run static validation checks:
+   ```bash
+   python tests/verify_static.py
+   ```
+
+---
+
+## Deployment Policy (Owner Authorization Required)
+
+This redesigned portfolio is staged strictly on local branch `redesign/professional-portfolio-local`.  
+**No push, pull request, or GitHub Pages deployment may be executed without explicit authorization from Saksham Rajpoot.**
+
+---
+
+## Contact
+
+- **Email:** [sakshamrajpoot094@gmail.com](mailto:sakshamrajpoot094@gmail.com)
+- **LinkedIn:** [Saksham Rajpoot](https://www.linkedin.com/in/saksham-rajpoot-38043624b)
+- **GitHub:** [SakshamRajpoot10](https://github.com/SakshamRajpoot10)

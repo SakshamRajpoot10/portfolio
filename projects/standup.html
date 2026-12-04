@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StandUp Case Study | Saksham Rajpoot</title>
+  <meta name="description"
+    content="Technical case study of StandUp — Habit Alarm &amp; Activity Tracker Android app built with React Native, Expo, TypeScript, Kotlin AlarmManager, and offline-first SQLite." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sakshamrajpoot10.github.io/portfolio/projects/standup.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="StandUp — Habit Alarm &amp; Activity Tracker | Case Study" />
+  <meta property="og:description"
+    content="Offline-first Android habit and alarm system combining native lock-screen AlarmManager services, 30-second camera verification, step tracking, and streak analytics." />
+  <meta property="og:image"
+    content="https://sakshamrajpoot10.github.io/portfolio/assets/projects/standup/01-dashboard.webp" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../base.css" />
+  <link rel="stylesheet" href="../layout.css" />
+  <link rel="stylesheet" href="../sections.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html#hero" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Saksham Rajpoot</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme"
+          aria-pressed="false">
+          <svg id="themeIconMoon" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="themeIconSun" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">View Resume</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Open navigation menu">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="../index.html#projects" class="mobile-nav-link active">Projects</a></li>
+        <li><a href="../index.html#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="../index.html#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="../index.html#about" class="mobile-nav-link">About</a></li>
+        <li><a href="../index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary">View Resume</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to Projects</a>
+        <div class="project-meta-row" style="margin-bottom: 14px;">
+          <span class="project-category">Android Development &middot; Mobile Engineering &middot; Productivity &amp;
+            Fitness</span>
+          <span class="status-badge status-warn">Submitted for PhonePe Appstore Review</span>
+        </div>
+        <h1 class="case-title">StandUp — Habit Alarm &amp; Activity Tracker</h1>
+        <p class="case-lead">
+          An offline-first Android application (<code>com.growthstreaks.standup</code>) combining native lock-screen alarm services,
+          a 30-second camera wake-up posture mission, hardware step tracking, and SQLite-backed habit accountability.
+        </p>
+
+        <div class="project-actions" style="border-top: none; padding-top: 0;">
+          <a href="https://sakshamrajpoot10.github.io/Growth-Streaks/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-primary">Official Website</a>
+          <a href="https://github.com/SakshamRajpoot10/Growth-Streaks" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary">Source Code (GitHub)</a>
+          <a href="https://sakshamrajpoot10.github.io/Growth-Streaks/privacy-policy.html" target="_blank"
+            rel="noopener noreferrer" class="btn btn-ghost">Privacy Policy</a>
+        </div>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-box">
+            <span class="fact-label">Mobile Stack</span>
+            <span class="fact-value">React Native 0.88, Expo 58, TypeScript, Kotlin</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Local Storage</span>
+            <span class="fact-value">SQLite (WAL Mode) &amp; Drizzle ORM</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Native Android</span>
+            <span class="fact-value">AlarmManager, BootReceiver, Step Sensor</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Distribution</span>
+            <span class="fact-value">Store review pending (Nov 22, 2026); no raw APKs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Problem &amp; Objective</h2>
+          <p style="margin-bottom: 12px;">
+            Standard alarm clocks are trivial to dismiss half-asleep, and standalone habit trackers remain passive
+            checklists disconnected from morning routines and daily physical movement.
+          </p>
+          <p>
+            StandUp integrates exact-timing native Android alarms directly with routine completion tracking, a
+            30-second upright camera verification mission, and local step/activity analytics without requiring user
+            accounts or cloud servers.
+          </p>
+        </article>
+
+        <article class="case-panel">
+          <h2>Verified Implementation Details</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Native Kotlin Alarm Layer:</strong> <code>StandUpAlarmActivity.kt</code>, <code>StandUpAlarmReceiver.kt</code>,
+              <code>StandUpAlarmService.kt</code>, <code>StandUpBootReceiver.kt</code>, and <code>StandUpNativeModule.kt</code> manage lock-screen
+              wakeups, <code>STREAM_ALARM</code> audio routing across 21 bundled ringtones, and reboot rescheduling.</li>
+            <li><strong>Camera Wake-Up Verification:</strong> <code>WakeUpCameraModal.tsx</code> requires holding an upright
+              posture check for 30 seconds before disarming morning wake-up alarms; frames stay ephemeral in memory.</li>
+            <li><strong>Activity &amp; Streak Tracking:</strong> <code>pedometer-service.ts</code>, SQLite Drizzle schemas,
+              accountability completion rings, and monthly streak heatmap calendars.</li>
+            <li><strong>AdMob Suppression Lock:</strong> <code>admob-service.ts</code> tracks <code>isAlarmOrCameraActive</code> to prevent
+              ads from interrupting active alarms or camera verification.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">On-Device Architecture</h2>
+          <p class="section-subtitle">Bridge between Expo/React Native UI, SQLite local persistence, and native Android
+            Kotlin services.</p>
+        </div>
+
+        <div class="arch-box">
+          <svg class="arch-svg" viewBox="0 0 840 250" role="img"
+            aria-label="StandUp architecture diagram showing Expo React Native screens, Zustand/Drizzle SQLite store, Native Bridge, and Kotlin AlarmManager/BootReceiver/Pedometer services">
+            <rect x="20" y="30" width="220" height="190" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="130" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">React Native / Expo UI</text>
+            <text x="130" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Accountability Dashboard</text>
+            <text x="130" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Routines &amp; Streak Calendar</text>
+            <text x="130" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">WakeUpCameraModal (30s)</text>
+            <text x="130" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Fitness Trends &amp; Targets</text>
+            <text x="130" y="186" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">AdMob Safety Guard</text>
+
+            <rect x="305" y="45" width="210" height="72" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" />
+            <text x="410" y="75" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">SQLite (WAL) + Zustand</text>
+            <text x="410" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Offline-First Local Store</text>
+
+            <rect x="305" y="142" width="210" height="68" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="410" y="172" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">StandUpNativeModule</text>
+            <text x="410" y="192" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">Kotlin Native Bridge</text>
+
+            <rect x="580" y="30" width="240" height="190" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="700" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">Android Native OS Layer</text>
+            <text x="700" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">AlarmManager (Exact/Doze)</text>
+            <text x="700" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">StandUpAlarmActivity</text>
+            <text x="700" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">StandUpAlarmService (Audio)</text>
+            <text x="700" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">StandUpBootReceiver</text>
+            <text x="700" y="186" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Hardware Step Sensor</text>
+
+            <line x1="240" y1="81" x2="305" y2="81" stroke="var(--accent)" stroke-width="2" />
+            <line x1="240" y1="176" x2="305" y2="176" stroke="var(--accent)" stroke-width="2" />
+            <line x1="515" y1="176" x2="580" y2="135" stroke="var(--accent)" stroke-width="2" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">Authentic Android Screenshots</h2>
+          <p class="section-subtitle">Captured directly from StandUp running on an Android device. Click any screen to
+            enlarge.</p>
+        </div>
+
+        <div class="gallery-grid mobile-gallery">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Today's Accountability ring, weekly alarm stats, and daily routine checklist.">
+              <img src="../assets/projects/standup/01-dashboard.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp Today's Accountability dashboard screen" />
+            </button>
+            <figcaption class="gallery-caption">Accountability Dashboard</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="My Routines screen showing standard and 30-second camera wake-up mission alarms.">
+              <img src="../assets/projects/standup/03-routines.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp My Routines and Alarms screen" />
+            </button>
+            <figcaption class="gallery-caption">Routines &amp; Camera Alarms</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Daily movement summary and streak badge tracking.">
+              <img src="../assets/projects/standup/02-movement.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp movement and streak counters screen" />
+            </button>
+            <figcaption class="gallery-caption">Movement &amp; Streak Badges</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="7-day activity trends and intraday step distribution charts.">
+              <img src="../assets/projects/standup/04-fitness-trends.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp fitness activity trends screen" />
+            </button>
+            <figcaption class="gallery-caption">Fitness &amp; Step Analytics</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Monthly habit streak calendar highlighting 100% completion days.">
+              <img src="../assets/projects/standup/06-streak-calendar.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp monthly habit streak calendar" />
+            </button>
+            <figcaption class="gallery-caption">Monthly Streak Calendar</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Configurable daily fitness targets modal for steps, distance, heart points, and calories.">
+              <img src="../assets/projects/standup/05-daily-targets.webp" width="460" height="1024" loading="lazy"
+                alt="StandUp configurable daily targets screen" />
+            </button>
+            <figcaption class="gallery-caption">Daily Targets Configuration</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Technical Challenges &amp; Decisions</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Expo Config Plugins + Kotlin Bridge:</strong> Added custom plugins (<code>withAlarmLockScreen</code>,
+              <code>withAlarmSounds</code>) and native Kotlin receivers so alarms survive Doze mode and device restarts.</li>
+            <li><strong>Privacy-First On-Device Design:</strong> No login or cloud backend; routine and fitness history
+              resides locally in SQLite, while camera posture detection runs strictly in volatile memory.</li>
+            <li><strong>Automated CI Builds:</strong> GitHub Actions workflow (<code>build-android.yml</code>) compiles release APK
+              and AAB artifacts using Java 17 and Gradle.</li>
+          </ul>
+        </article>
+
+        <article class="case-panel">
+          <h2>Distribution Status &amp; Limitations</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Store Review Status:</strong> Submitted for certification review on PhonePe Appstore (Indus) on
+              November 22, 2026. Browser inspection confirms the store URL currently resolves to a placeholder listing and
+              <code>APP_STORE_URL</code> in the project site remains empty until approval.</li>
+            <li><strong>Distribution Policy:</strong> Raw APK binaries are intentionally excluded from public GitHub
+              distribution.</li>
+            <li><strong>Device Constraints:</strong> Alarm delivery and step-sensor behavior can still depend on OEM
+              battery-optimization policies across Android vendors; users can grant exact-alarm and battery exemptions
+              in-app.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="container case-footer-nav">
+      <a href="sentrix-iam.html" class="btn btn-secondary">&larr; Previous: Sentrix IAM</a>
+      <a href="cloud-rasoi.html" class="btn btn-primary">Next: Cloud Rasoi &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saksham Rajpoot</span>
+        <a href="../index.html#contact" style="color: var(--accent);">Contact Saksham</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="screenshotDialog" class="lightbox-dialog" aria-labelledby="lightboxCaption">
+    <div class="lightbox-header">
+      <span id="lightboxCaption" class="lightbox-caption">Screenshot preview</span>
+      <button type="button" class="btn btn-ghost btn-sm" id="lightboxClose" aria-label="Close image preview">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
+    </div>
+  </dialog>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="../app.js" defer></script>
+</body>
+
+</html>

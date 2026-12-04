@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentrix IAM Case Study | Saksham Rajpoot</title>
+  <meta name="description"
+    content="Technical case study of Sentrix — Agentic Identity &amp; Access Management built with Java 21, Spring Boot, React 19, FastAPI, PostgreSQL, Redis, PyTorch, and Scikit-learn." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sakshamrajpoot10.github.io/portfolio/projects/sentrix-iam.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Sentrix — Agentic Identity &amp; Access Management | Case Study" />
+  <meta property="og:description"
+    content="Zero-trust IAM architecture for autonomous AI agents combining RBAC/ABAC policy enforcement, behavioral anomaly detection, and real-time security monitoring." />
+  <meta property="og:image"
+    content="https://sakshamrajpoot10.github.io/portfolio/assets/projects/sentrix/dashboard.webp" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../base.css" />
+  <link rel="stylesheet" href="../layout.css" />
+  <link rel="stylesheet" href="../sections.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html#hero" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Saksham Rajpoot</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme"
+          aria-pressed="false">
+          <svg id="themeIconMoon" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="themeIconSun" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">View Resume</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Open navigation menu">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="../index.html#projects" class="mobile-nav-link active">Projects</a></li>
+        <li><a href="../index.html#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="../index.html#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="../index.html#about" class="mobile-nav-link">About</a></li>
+        <li><a href="../index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary">View Resume</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to Projects</a>
+        <div class="project-meta-row" style="margin-bottom: 14px;">
+          <span class="project-category">Java Full Stack &middot; Backend Engineering &middot; AI/ML &middot;
+            Cybersecurity</span>
+          <span class="status-badge status-info">Implemented &middot; Live Demo Unavailable</span>
+        </div>
+        <h1 class="case-title">Sentrix — Agentic Identity &amp; Access Management</h1>
+        <p class="case-lead">
+          An identity and access management platform built for autonomous AI agents, combining policy-based
+          authorization, continuous behavioral anomaly scoring, adaptive rate limiting, and real-time security console
+          monitoring.
+        </p>
+
+        <div class="project-actions" style="border-top: none; padding-top: 0;">
+          <a href="https://github.com/SakshamRajpoot10/Sentrix-IAM" target="_blank" rel="noopener noreferrer"
+            class="btn btn-primary">Source Code (GitHub)</a>
+        </div>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-box">
+            <span class="fact-label">Primary Stack</span>
+            <span class="fact-value">Java 21, Spring Boot 3.3, React 19, FastAPI</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Data &amp; Cache</span>
+            <span class="fact-value">PostgreSQL, Flyway, Redis</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">ML Models</span>
+            <span class="fact-value">PyTorch LSTM Autoencoder &amp; Isolation Forest</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Deployment Status</span>
+            <span class="fact-value">Docker &amp; Render configured; no public demo URL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Problem &amp; Objective</h2>
+          <p style="margin-bottom: 12px;">
+            Traditional IAM platforms authenticate human users once per session and assume trust afterward. Autonomous AI
+            agents operate continuously, invoke tools at high frequency, and can drift or be compromised mid-session
+            through prompt injection or credential misuse.
+          </p>
+          <p>
+            Sentrix was designed to provide non-human identities with scoped API-key authentication, JWT sessions,
+            priority-ordered RBAC/ABAC policy enforcement, and continuous risk evaluation that can throttle or suspend
+            anomalous agents automatically.
+          </p>
+        </article>
+
+        <article class="case-panel">
+          <h2>Verified Implementation &amp; Scope</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Spring Boot API (<code>backend/</code>):</strong> Controllers and services for auth, agent lifecycle,
+              policies, resources, analytics, audit logs, settings, webhooks, and Razorpay billing integration.</li>
+            <li><strong>React Console (<code>frontend/</code>):</strong> TypeScript + React 19.2.7 + Vite 8 dashboard with Recharts
+              risk timelines and STOMP/SockJS WebSocket feeds.</li>
+            <li><strong>FastAPI ML Service (<code>ml/</code>):</strong> Exposes <code>/predict</code>, <code>/baseline/{agent_id}</code>, <code>/train</code>, and
+              <code>/model/info</code> backed by saved PyTorch (<code>lstm_autoencoder.pt</code>) and Scikit-learn
+              (<code>isolation_forest.joblib</code>) artifacts.</li>
+            <li><strong>Client SDKs (<code>sdk/</code>):</strong> Python (<code>SentrixClient</code>) and JavaScript client packages with an
+              end-to-end Python integration test (<code>test_integration.py</code>).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">System Architecture</h2>
+          <p class="section-subtitle">Multi-service authorization, telemetry, and risk-scoring flow inspected from source
+            and Docker/Render configuration.</p>
+        </div>
+
+        <div class="arch-box">
+          <svg class="arch-svg" viewBox="0 0 860 290" role="img"
+            aria-label="Sentrix IAM architecture diagram showing Agent SDK, Spring Boot API Gateway, PostgreSQL, Redis, FastAPI ML Service, and React Console">
+            <rect x="14" y="95" width="140" height="72" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="84" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">AI Agent + SDK</text>
+            <text x="84" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">Python / JS</text>
+
+            <rect x="210" y="75" width="200" height="112" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" />
+            <text x="310" y="106" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">Spring Boot 3.3 API</text>
+            <text x="310" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">JWT + SHA-256 Keys</text>
+            <text x="310" y="147" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">RBAC/ABAC Policy Engine</text>
+            <text x="310" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">WebSocket / Rate Limiter</text>
+
+            <rect x="480" y="20" width="160" height="66" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="560" y="48" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">PostgreSQL 17</text>
+            <text x="560" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">Flyway + Audit Logs</text>
+
+            <rect x="480" y="108" width="160" height="66" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="560" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">Redis 7 Cache</text>
+            <text x="560" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">Sessions &amp; Quotas</text>
+
+            <rect x="480" y="196" width="160" height="74" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="560" y="224" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">FastAPI ML Service</text>
+            <text x="560" y="244" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">LSTM + Isolation Forest</text>
+
+            <rect x="700" y="95" width="146" height="72" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="773" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="var(--heading)">React 19 Console</text>
+            <text x="773" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">Vite + STOMP WS</text>
+
+            <line x1="154" y1="131" x2="210" y2="131" stroke="var(--accent)" stroke-width="2" />
+            <line x1="410" y1="100" x2="480" y2="53" stroke="var(--accent)" stroke-width="2" />
+            <line x1="410" y1="131" x2="480" y2="141" stroke="var(--accent)" stroke-width="2" />
+            <line x1="410" y1="162" x2="480" y2="233" stroke="var(--accent)" stroke-width="2" />
+            <line x1="640" y1="141" x2="700" y2="131" stroke="var(--accent)" stroke-width="2" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">Application Screenshots &amp; Architecture Asset</h2>
+          <p class="section-subtitle">Click any image to enlarge in an accessible viewer (press Escape to close).</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Sentrix Security Console showing active agents, policies, 24h evaluation activity, and threat charts.">
+              <img src="../assets/projects/sentrix/dashboard.webp" width="1200" height="697" loading="lazy"
+                alt="Sentrix Security Console dashboard" />
+            </button>
+            <figcaption class="gallery-caption">Security Console Dashboard (<code>docs/images/dashboard.png</code>)</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Sentrix landing page introducing runtime identity governance and agent fleet monitoring.">
+              <img src="../assets/projects/sentrix/landing-page.webp" width="1200" height="697" loading="lazy"
+                alt="Sentrix landing page interface" />
+            </button>
+            <figcaption class="gallery-caption">Landing Page (<code>docs/images/landing-page.png</code>)</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Organization Access Portal sign-in view.">
+              <img src="../assets/projects/sentrix/login-page.webp" width="1200" height="697" loading="lazy"
+                alt="Sentrix organization sign-in portal" />
+            </button>
+            <figcaption class="gallery-caption">Authentication Portal (<code>docs/images/login-page.png</code>)</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Sentrix high-level component architecture diagram from repository documentation.">
+              <img src="../assets/projects/sentrix/architecture.webp" width="1024" height="1024" loading="lazy"
+                alt="Sentrix system architecture diagram" />
+            </button>
+            <figcaption class="gallery-caption">Architecture Overview (<code>docs/images/architecture.png</code>)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Key Engineering Decisions</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Decoupled ML Scoring Service:</strong> Offloaded PyTorch LSTM Autoencoder and Isolation Forest
+              inference to a Python FastAPI service via Spring WebClient so Java request handling stays non-blocking.</li>
+            <li><strong>DENY-Takes-Precedence Policy Engine:</strong> Implemented priority-ordered RBAC/ABAC evaluation
+              with explicit enforcement modes (<code>ENFORCING</code>, <code>PERMISSIVE</code>, <code>DISABLED</code>) and version tracking.</li>
+            <li><strong>Prefix-Indexed SHA-256 API Keys:</strong> Agent credentials are stored hashed rather than in
+              plaintext, paired with short-lived JWT tokens cached in Redis.</li>
+          </ul>
+        </article>
+
+        <article class="case-panel">
+          <h2>Verification Notes &amp; Known Limitations</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Public Deployment:</strong> Docker Compose, Nginx, <code>render.yaml</code>, and <code>vercel.json</code> exist in the
+              repository, but no live production URL is verified online.</li>
+            <li><strong>Test Coverage Status:</strong> <code>sdk/python/tests/test_integration.py</code> provides an end-to-end
+              integration flow script; however, Spring Boot JUnit test blocks in <code>backend/build.gradle</code> are currently
+              commented out.</li>
+            <li><strong>Repository Audit Discrepancies:</strong> <code>frontend/package.json</code> declares React 19.2.7 (README
+              mentions React 18), and <code>api.ts</code> reads <code>VITE_API_BASE_URL</code> (README documents <code>VITE_API_URL</code>).</li>
+            <li><strong>Billing &amp; Compliance Scope:</strong> Razorpay billing entities/controllers are implemented in
+              code, not operated as a live commercial service; no SOC 2 or ISO certification is claimed.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="container case-footer-nav">
+      <a href="../index.html#projects" class="btn btn-secondary">&larr; All Projects</a>
+      <a href="standup.html" class="btn btn-primary">Next: StandUp &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saksham Rajpoot</span>
+        <a href="../index.html#contact" style="color: var(--accent);">Contact Saksham</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="screenshotDialog" class="lightbox-dialog" aria-labelledby="lightboxCaption">
+    <div class="lightbox-header">
+      <span id="lightboxCaption" class="lightbox-caption">Screenshot preview</span>
+      <button type="button" class="btn btn-ghost btn-sm" id="lightboxClose" aria-label="Close image preview">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
+    </div>
+  </dialog>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="../app.js" defer></script>
+</body>
+
+</html>

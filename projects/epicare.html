@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EpiCare Case Study | Saksham Rajpoot</title>
+  <meta name="description"
+    content="Technical case study of EpiCare — Epilepsy Monitoring System combining Python/Django web portal, Android Java client, and EEG seizure classification models." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sakshamrajpoot10.github.io/portfolio/projects/epicare.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="EpiCare — Epilepsy Monitoring System | Case Study" />
+  <meta property="og:description"
+    content="Academic seizure detection and monitoring prototype combining UCI EEG ML classification (XGBoost), Django web views, and an Android Java client." />
+  <meta property="og:image"
+    content="https://sakshamrajpoot10.github.io/portfolio/assets/projects/epicare/roc-curve.webp" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../base.css" />
+  <link rel="stylesheet" href="../layout.css" />
+  <link rel="stylesheet" href="../sections.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html#hero" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Saksham Rajpoot</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme"
+          aria-pressed="false">
+          <svg id="themeIconMoon" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="themeIconSun" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">View Resume</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Open navigation menu">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="../index.html#projects" class="mobile-nav-link active">Projects</a></li>
+        <li><a href="../index.html#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="../index.html#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="../index.html#about" class="mobile-nav-link">About</a></li>
+        <li><a href="../index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary">View Resume</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to Projects</a>
+        <div class="project-meta-row" style="margin-bottom: 14px;">
+          <span class="project-category">AI / ML &middot; IoT &middot; Healthcare Technology &middot; Academic
+            Project</span>
+          <span class="status-badge status-warn">Experimental / Academic Prototype</span>
+        </div>
+        <h1 class="case-title">EpiCare — Epilepsy Monitoring System</h1>
+        <p class="case-lead">
+          An academic epilepsy monitoring and seizure-prediction prototype built during B.Tech CSE (Jan &ndash; Mar
+          2025), combining an ML benchmark on 11,500 UCI EEG signal segments, a Python Django web portal, and a native
+          Java Android client.
+        </p>
+
+        <div class="project-actions" style="border-top: none; padding-top: 0;">
+          <a href="https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE" target="_blank"
+            rel="noopener noreferrer" class="btn btn-primary">Source Code (GitHub)</a>
+        </div>
+
+        <div class="case-meta-grid">
+          <div class="case-meta-box">
+            <span class="fact-label">ML &amp; Data</span>
+            <span class="fact-value">Python, XGBoost, Scikit-learn, TensorFlow/Keras</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Web Portal</span>
+            <span class="fact-value">Django (<code>EEG_website/</code>), SQLite</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Mobile Client</span>
+            <span class="fact-value">Java (Android), Retrofit, SMS/Location models</span>
+          </div>
+          <div class="case-meta-box">
+            <span class="fact-label">Validation Metric</span>
+            <span class="fact-value">98.18% XGBoost (UCI EEG validation split)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Problem &amp; Objective</h2>
+          <p style="margin-bottom: 12px;">
+            Epileptic seizures occur unpredictably, creating acute safety risks when caregivers are not nearby. The
+            project explored combining automated signal classification with patient-caregiver alert workflows and
+            longitudinal seizure-history logging.
+          </p>
+          <p>
+            EpiCare trains and compares supervised ML classifiers on public EEG recordings and embeds the serialized
+            XGBoost model into a Django web portal paired with an Android companion application.
+          </p>
+        </article>
+
+        <article class="case-panel">
+          <h2>Verified Repository Components</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>ML Training Notebook (<code>student_given_data/</code>):</strong> <code>epileptic_seizure_detection.ipynb</code> loads
+              11,500 EEG records (178 features), addresses class imbalance (9,200 non-seizure / 2,300 seizure resampled
+              to 9,078 / 9,043), and evaluates 7 classifiers.</li>
+            <li><strong>Django Web Application (<code>EEG_website/</code>):</strong> Loads <code>XgBoostModel.pickle</code> via <code>joblib</code>,
+              processes 178-length numeric vectors (<code>process_sensor_data</code>), and manages patient/doctor dashboards and
+              <code>EpilepsyRecord</code> history.</li>
+            <li><strong>Android Java App (<code>java/com/epicare/</code>):</strong> Implements login/registration, doctor/patient
+              views, <code>BluetoothDataModel</code>, <code>LocationDataModel</code>, SMS emergency contact fragments, and Retrofit API
+              helpers.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">System Architecture</h2>
+          <p class="section-subtitle">Data pipeline and application layers verified in the repository source code.</p>
+        </div>
+
+        <div class="arch-box">
+          <svg class="arch-svg" viewBox="0 0 820 230" role="img"
+            aria-label="EpiCare architecture diagram showing UCI EEG Dataset and ML Notebook, Serialized XGBoost Model, Django Web Portal, and Android Java Client">
+            <rect x="20" y="55" width="210" height="120" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="125" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">ML Training Pipeline</text>
+            <text x="125" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">UCI EEG (11,500 x 178)</text>
+            <text x="125" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Resampling + XGBoost</text>
+            <text x="125" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">XgBoostModel.pickle</text>
+
+            <rect x="300" y="55" width="220" height="120" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" />
+            <text x="410" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">Django Web Backend</text>
+            <text x="410" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">process_sensor_data()</text>
+            <text x="410" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Patient/Doctor Views</text>
+            <text x="410" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">EpilepsyRecord History</text>
+
+            <rect x="590" y="55" width="210" height="120" rx="8" fill="var(--surface-subtle)" stroke="var(--border-strong)" />
+            <text x="695" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--heading)">Android Java Client</text>
+            <text x="695" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Retrofit API Service</text>
+            <text x="695" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text)">Bluetooth &amp; Location</text>
+            <text x="695" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">SMS Member Alerts</text>
+
+            <line x1="230" y1="115" x2="300" y2="115" stroke="var(--accent)" stroke-width="2" />
+            <line x1="520" y1="115" x2="590" y2="115" stroke="var(--accent)" stroke-width="2" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 28px;">
+          <h2 class="section-title">ML Evaluation &amp; Signal Plots</h2>
+          <p class="section-subtitle">Extracted directly from <code>epileptic_seizure_detection.ipynb</code> outputs. Click any
+            plot to enlarge.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="ROC Curve comparing XGBoost (0.982), Random Forest (0.963), K-NN (0.960), Naive Bayes (0.915), SVM (0.914), and Logistic Regression (0.634) on the resampled UCI EEG validation split.">
+              <img src="../assets/projects/epicare/roc-curve.webp" width="1200" height="774" loading="lazy"
+                alt="ROC curve comparing seizure detection models" />
+            </button>
+            <figcaption class="gallery-caption">Model ROC Curve Comparison (XGBoost AUC = 0.982)</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger"
+              data-caption="Multi-channel EEG signal amplitude distribution across 11,500 observations in the UCI dataset.">
+              <img src="../assets/projects/epicare/eeg-channels.webp" width="1200" height="619" loading="lazy"
+                alt="Stacked EEG channel signal distribution plot" />
+            </button>
+            <figcaption class="gallery-caption">EEG Feature Channels Visualization</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section section-muted">
+      <div class="container case-two-col">
+        <article class="case-panel">
+          <h2>Experimental ML Benchmark Results</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Dataset:</strong> UCI Epileptic Seizure Recognition dataset (11,500 samples &times; 178 EEG
+              features), resampled to balance classes before train/validation/test split (10,872 / 3,624 / 3,625).</li>
+            <li><strong>Validation Accuracy Observed in Notebook:</strong> XGBoost 98.18%, K-NN (k=9) 95.97%, SVM (poly)
+              93.85%, Gaussian Naive Bayes 91.45%, Logistic Regression 63.33% (plus 1D CNN &amp; Random Forest models
+              saved in <code>EEG_website/model/</code>).</li>
+          </ul>
+        </article>
+
+        <article class="case-panel">
+          <h2>Discrepancies, Safety &amp; Medical Disclaimer</h2>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li><strong>Experimental vs. Clinical Accuracy:</strong> The ~98% metric reflects validation performance on
+              a balanced public EEG benchmark dataset, <em>not</em> clinical accuracy on wearable ECG hardware or live
+              patients.</li>
+            <li><strong>Medical Disclaimer:</strong> EpiCare is an academic software prototype with no regulatory
+              approval and must not be used as a diagnostic tool or substitute for professional medical care.</li>
+            <li><strong>README vs. Codebase Note:</strong> The repository README references Node.js/Express/Firebase,
+              while the inspected web server implementation in <code>EEG_website/</code> is Python Django with local model files
+              and SQLite.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="container case-footer-nav">
+      <a href="cloud-rasoi.html" class="btn btn-secondary">&larr; Previous: Cloud Rasoi</a>
+      <a href="lingualeap.html" class="btn btn-primary">Next: LinguaLeap &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saksham Rajpoot</span>
+        <a href="../index.html#contact" style="color: var(--accent);">Contact Saksham</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="screenshotDialog" class="lightbox-dialog" aria-labelledby="lightboxCaption">
+    <div class="lightbox-header">
+      <span id="lightboxCaption" class="lightbox-caption">Screenshot preview</span>
+      <button type="button" class="btn btn-ghost btn-sm" id="lightboxClose" aria-label="Close image preview">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
+    </div>
+  </dialog>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="../app.js" defer></script>
+</body>
+
+</html>

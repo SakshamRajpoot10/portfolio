@@ -1,3 +1,5 @@
-@import url('base.css');
-@import url('layout.css');
-@import url('sections.css');
+/* ==========================================================================
+   MASTER STYLESHEET ENTRYPOINT
+   base.css, layout.css, and sections.css are linked directly in HTML <head>
+   to eliminate render-blocking @import waterfalls.
+   ========================================================================== */

@@ -1,525 +1,853 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saksham Rajpoot | Full Stack Web Developer Portfolio</title>
+  <title>Saksham Rajpoot | Software Developer &amp; Java Full Stack Portfolio</title>
   <meta name="description"
-    content="Portfolio of Saksham Rajpoot - Full Stack Web Developer specializing in Java, React, and modern web technologies." />
+    content="Software development portfolio of Saksham Rajpoot — Computer Science graduate building Java and Spring Boot backends, React full-stack web platforms, offline-first Android apps, and ML-backed monitoring systems." />
+  <meta name="author" content="Saksham Rajpoot" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sakshamrajpoot10.github.io/portfolio/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sakshamrajpoot10.github.io/portfolio/" />
+  <meta property="og:title" content="Saksham Rajpoot | Software Developer &amp; Java Full Stack Portfolio" />
+  <meta property="og:description"
+    content="Explore Saksham Rajpoot's verified engineering projects across Java, Spring Boot, React, Android, Python/FastAPI, and Machine Learning." />
+  <meta property="og:image" content="https://sakshamrajpoot10.github.io/portfolio/assets/profile/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Saksham Rajpoot | Software Developer &amp; Java Full Stack Portfolio" />
+  <meta name="twitter:description"
+    content="Computer Science graduate building full-stack applications, backend systems, Android apps, and ML software." />
+  <meta name="twitter:image" content="https://sakshamrajpoot10.github.io/portfolio/assets/profile/og-preview.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="layout.css" />
+  <link rel="stylesheet" href="sections.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Saksham Rajpoot",
+      "url": "https://sakshamrajpoot10.github.io/portfolio/",
+      "image": "https://sakshamrajpoot10.github.io/portfolio/assets/profile/saksham-rajpoot.webp",
+      "jobTitle": "Software Developer",
+      "email": "mailto:sakshamrajpoot094@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jhansi",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Hindustan College of Science and Technology"
+      },
+      "sameAs": [
+        "https://github.com/SakshamRajpoot10",
+        "https://www.linkedin.com/in/saksham-rajpoot-38043624b"
+      ],
+      "knowsAbout": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "MySQL",
+        "Android Development",
+        "Python",
+        "FastAPI"
+      ]
+    }
+  </script>
 </head>
 
 <body>
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="loader-content">
-      <div class="loader-ring"></div>
-      <p class="loader-text">Loading Portfolio...</p>
-    </div>
-  </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Three.js Canvas -->
-  <canvas id="three-canvas"></canvas>
-
-
-  <!-- Navbar -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo" aria-label="Home">
-        <span class="logo-text"><span class="gradient-text">SR</span></span>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Saksham Rajpoot</span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme"
+          aria-pressed="false">
+          <svg id="themeIconMoon" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="themeIconSun" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
         </button>
+
         <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
-          rel="noopener noreferrer" class="btn-resume" id="downloadResume">
-          <i class="fas fa-download"></i> <span>Resume</span>
+          rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">
+          <span>View Resume</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
         </a>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Open navigation menu">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
         </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <ul class="mobile-nav-links">
-      <li><a href="#hero" class="mobile-link">Home</a></li>
-      <li><a href="#about" class="mobile-link">About</a></li>
-      <li><a href="#skills" class="mobile-link">Skills</a></li>
-      <li><a href="#projects" class="mobile-link">Projects</a></li>
-      <li><a href="#education" class="mobile-link">Education</a></li>
-      <li><a href="#contact" class="mobile-link">Contact</a></li>
-    </ul>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary">
+          View Resume
+        </a>
+      </div>
+    </nav>
   </div>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="hero-particles" id="heroParticles"></div>
-    <div class="hero-content">
-      <div class="hero-text">
-        <p class="hero-greeting animate-on-scroll">
-          <span class="wave">👋</span> Hello, I'm
-        </p>
-        <h1 class="hero-name animate-on-scroll">
-          <span class="gradient-text">Saksham</span> Rajpoot
-        </h1>
-        <div class="hero-typing animate-on-scroll">
-          <span class="typing-prefix">I'm a </span>
-          <span class="typing-text" id="typingText"></span>
-          <span class="typing-cursor">|</span>
-        </div>
-        <p class="hero-tagline animate-on-scroll">
-          <i class="fas fa-quote-left quote-icon"></i>
-          Guided by Duty, Driven by Excellence.
-          <i class="fas fa-quote-right quote-icon"></i>
-        </p>
-        <div class="hero-cta animate-on-scroll">
-          <a href="#projects" class="btn btn-primary">
-            <span>View Projects</span> <i class="fas fa-arrow-right"></i>
-          </a>
-          <a href="#contact" class="btn btn-secondary">
-            <span>Get In Touch</span> <i class="fas fa-envelope"></i>
-          </a>
-        </div>
-        <div class="hero-socials animate-on-scroll">
-          <a href="https://www.linkedin.com/in/saksham-rajpoot-38043624b" target="_blank" rel="noopener noreferrer"
-            class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
-            class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="mailto:sakshamrajpoot094@gmail.com" class="social-link" aria-label="Email"><i
-              class="fas fa-envelope"></i></a>
-        </div>
-      </div>
-      <div class="hero-image animate-on-scroll">
-        <div class="profile-wrapper">
-          <div class="profile-glow"></div>
-          <div class="profile-ring"></div>
-          <img src="https://www.image2url.com/r2/default/images/1777795240220-d097accb-60e7-4952-be88-c10075b58267.png"
-            alt="Saksham Rajpoot" class="profile-img" />
-        </div>
-        <div class="floating-badge badge-1">
-          <i class="fab fa-react"></i> React
-        </div>
-        <div class="floating-badge badge-2">
-          <i class="fab fa-java"></i> Java
-        </div>
-        <div class="floating-badge badge-3">
-          <i class="fas fa-database"></i> SQL
-        </div>
-      </div>
-    </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-      <div class="scroll-mouse">
-        <div class="scroll-wheel"></div>
-      </div>
-      <span>Scroll Down</span>
-    </a>
-  </section>
-
-  <!-- About Section -->
-  <section class="section about" id="about">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-user"></i> About Me</span>
-        <h2 class="section-title">Know <span class="gradient-text">Who I Am</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="about-grid">
-        <div class="about-content animate-on-scroll">
-          <p class="about-text-main">I am an aspiring Software Developer with a passion for building functional and
-            user-centric web applications. Currently, I am focused on deepening my expertise in Java Full Stack Web
-            Development, refining my skills in both backend architecture and responsive frontend design.</p>
-          <p class="about-text-detail">I hold a B.Tech in Computer Science and Engineering from Hindustan College of
-            Science and Technology. My technical journey is driven by a strong foundation in core computer science
-            concepts, including Data Structures, Object-Oriented Programming (OOP), and Database Management Systems
-            (DBMS).</p>
-          <div class="about-info-cards">
-            <div class="info-card">
-              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div class="info-content">
-                <span class="info-label">Location</span>
-                <span class="info-value">Jhansi, Uttar Pradesh, India</span>
-              </div>
-            </div>
-            <div class="info-card">
-              <div class="info-icon"><i class="fas fa-envelope"></i></div>
-              <div class="info-content">
-                <span class="info-label">Email</span>
-                <span class="info-value">sakshamrajpoot094@gmail.com</span>
-              </div>
-            </div>
-            <div class="info-card">
-              <div class="info-icon"><i class="fas fa-code"></i></div>
-              <div class="info-content">
-                <span class="info-label">Domain</span>
-                <span class="info-value">Web Development</span>
-              </div>
-            </div>
-            <div class="info-card">
-              <div class="info-icon"><i class="fas fa-circle-check"></i></div>
-              <div class="info-content">
-                <span class="info-label">Status</span>
-                <span class="info-value available">Open for Opportunities</span>
-              </div>
-            </div>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content-col">
+          <div class="hero-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE Graduate (2025) &middot; Open to Software Developer Roles</span>
           </div>
-        </div>
-        <div class="about-stats animate-on-scroll">
-          <div class="stat-card">
-            <div class="stat-number" data-count="2">0</div>
-            <div class="stat-label">Projects Built</div>
+          <h1 class="hero-title" id="hero-heading">Saksham Rajpoot</h1>
+          <p class="hero-role">Software Developer | Java Full Stack</p>
+          <p class="hero-summary">
+            Computer Science graduate focused on building full-stack web applications, Java and Spring Boot backend
+            services, offline-first Android experiences, and ML-backed monitoring systems with clean architecture and
+            measurable engineering reliability.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="https://drive.google.com/file/d/1_Y5qUc1mbKzgworhLtOVqSW7aWBm4oJd/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="btn btn-secondary">
+              <span>View Resume</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
           </div>
-          <div class="stat-card">
-            <div class="stat-number" data-count="10">0</div>
-            <div class="stat-label">Technologies</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number" data-count="1">0</div>
-            <div class="stat-label">Degree Earned</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number" data-count="100">0</div>
-            <div class="stat-label">% Dedication</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-cogs"></i> My Skills</span>
-        <h2 class="section-title">Technologies I <span class="gradient-text">Work With</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-category animate-on-scroll">
-          <div class="category-header"><i class="fas fa-palette"></i> Frontend</div>
-          <div class="skill-items">
-            <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fab fa-js-square"></i><span>JavaScript</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fab fa-react"></i><span>React.js</span>
-              <div class="skill-glow"></div>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category animate-on-scroll">
-          <div class="category-header"><i class="fas fa-server"></i> Backend</div>
-          <div class="skill-items">
-            <div class="skill-item"><i class="fab fa-java"></i><span>Java</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-leaf"></i><span>Spring</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-plug"></i><span>REST APIs</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-layer-group"></i><span>Hibernate</span>
-              <div class="skill-glow"></div>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category animate-on-scroll">
-          <div class="category-header"><i class="fas fa-database"></i> Databases</div>
-          <div class="skill-items">
-            <div class="skill-item"><i class="fas fa-database"></i><span>MySQL</span>
-              <div class="skill-glow"></div>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category animate-on-scroll">
-          <div class="category-header"><i class="fas fa-tools"></i> Tools</div>
-          <div class="skill-items">
-            <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-code"></i><span>Eclipse</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fab fa-github"></i><span>GitHub</span>
-              <div class="skill-glow"></div>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category animate-on-scroll">
-          <div class="category-header"><i class="fas fa-robot"></i> AI Tools</div>
-          <div class="skill-items">
-            <div class="skill-item"><i class="fas fa-brain"></i><span>Claude</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fab fa-github"></i><span>Copilot</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-gem"></i><span>Gemini</span>
-              <div class="skill-glow"></div>
-            </div>
-            <div class="skill-item"><i class="fas fa-rocket"></i><span>Antigravity</span>
-              <div class="skill-glow"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section class="section projects" id="projects">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-diagram-project"></i> My Projects</span>
-        <h2 class="section-title">Featured <span class="gradient-text">Works</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="project-filters animate-on-scroll">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Web App</button>
-        <button class="filter-btn" data-filter="mobile">Mobile App</button>
-      </div>
-      <div class="projects-grid">
-        <div class="project-card animate-on-scroll" data-category="web mobile">
-          <div class="project-image">
-            <div class="project-overlay">
-              <a href="https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE.git" target="_blank"
-                rel="noopener noreferrer" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
-            <div class="project-visual">
-              <i class="fas fa-heartbeat"></i>
-            </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">Python</span><span class="tag">Java</span><span class="tag">React</span><span
-                class="tag">Node.js</span><span class="tag">SQL</span><span class="tag">XgBoost</span>
-            </div>
-            <h3 class="project-title">EpiCare - Epilepsy Monitoring System</h3>
-            <p class="project-desc">Designed a real-time monitoring system with 98% seizure detection accuracy using
-              XgBoost and Random Forest algorithms on EEG data. Developed a secure cloud dashboard to log and visualize
-              11,500+ EEG signal samples. Built an automated alert system delivering seizure notifications in under 10
-              seconds.</p>
-            <div class="project-footer">
-              <span class="project-status completed"><i class="fas fa-check-circle"></i> Completed</span>
-              <a href="https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE.git" target="_blank"
-                rel="noopener noreferrer" class="project-github"><i class="fab fa-github"></i> Source Code</a>
-            </div>
-          </div>
-        </div>
-        <div class="project-card animate-on-scroll" data-category="web">
-          <div class="project-image">
-            <div class="project-overlay">
-              <a href="https://github.com/SakshamRajpoot10/Lingualeap.git" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="GitHub" title="Source Code"><i class="fab fa-github"></i></a>
-              <a href="https://lingualeap-learning.vercel.app/" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="Live Demo" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-            <div class="project-visual">
-              <i class="fas fa-language"></i>
-            </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span
-                class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">SQL</span>
-            </div>
-            <h3 class="project-title">LinguaLeap</h3>
-            <p class="project-desc">Developed LinguaLeap, a full-stack language class booking app enabling real-time
-              student-teacher interaction. Built responsive interfaces using React.js and implemented RESTful APIs for
-              scheduling and data management. Ensured backend reliability with extensive API testing using Postman.</p>
-            <div class="project-footer">
-              <span class="project-status completed"><i class="fas fa-check-circle"></i> Completed</span>
-              <a href="https://lingualeap-learning.vercel.app/" target="_blank" rel="noopener noreferrer"
-                class="project-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-              <a href="https://github.com/SakshamRajpoot10/Lingualeap.git" target="_blank" rel="noopener noreferrer"
-                class="project-github"><i class="fab fa-github"></i> Source Code</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education Section -->
-  <section class="section education" id="education">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-graduation-cap"></i> Education</span>
-        <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item animate-on-scroll">
-          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <h3>B.Tech in Computer Science and Engineering</h3>
-              <span class="timeline-badge">Graduated 2025</span>
-            </div>
-            <p class="timeline-institute"><i class="fas fa-university"></i> Hindustan College of Science and Technology
-            </p>
-            <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Mathura, Uttar Pradesh</p>
-            <p class="timeline-desc">CGPA: 6.1</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Certifications Section -->
-  <section class="section certifications" id="certifications">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-certificate"></i> Certifications</span>
-        <h2 class="section-title">Credentials & <span class="gradient-text">Achievements</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="cert-empty animate-on-scroll">
-        <div class="empty-icon"><i class="fas fa-award"></i></div>
-        <p>Currently pursuing certifications to validate my expertise.</p>
-        <p class="subtext">Stay tuned for updates!</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Section -->
-  <section class="section cta-section" id="cta">
-    <div class="container">
-      <div class="cta-card animate-on-scroll">
-        <div class="cta-glow"></div>
-        <h2 class="cta-title">Let's work <span class="gradient-text">together!</span></h2>
-        <p class="cta-text">I'm currently open for opportunities and would love to hear about your next project.</p>
-        <div class="cta-availability">
-          <span class="pulse-dot"></span> Open for Opportunities
-        </div>
-        <div class="cta-buttons">
-          <a href="#contact" class="btn btn-primary"><span>Get In Touch</span> <i class="fas fa-arrow-right"></i></a>
-          <a href="mailto:sakshamrajpoot094@gmail.com" class="btn btn-secondary"><span>Email Me</span> <i
-              class="fas fa-envelope"></i></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section class="section contact" id="contact">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-badge"><i class="fas fa-paper-plane"></i> Contact</span>
-        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info animate-on-scroll">
-          <h3>Let's Connect</h3>
-          <p>Feel free to reach out for collaborations or just a friendly chat.</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-              <div><span class="contact-label">Email</span><a
-                  href="mailto:sakshamrajpoot094@gmail.com">sakshamrajpoot094@gmail.com</a></div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div><span class="contact-label">Location</span><span>Jhansi, Uttar Pradesh, India</span></div>
-            </div>
-          </div>
-          <div class="contact-socials">
-            <a href="https://www.linkedin.com/in/saksham-rajpoot-38043624b" target="_blank" rel="noopener noreferrer"
-              class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <div class="hero-links">
             <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
-              class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="mailto:sakshamrajpoot094@gmail.com" class="social-btn" aria-label="Email"><i
-                class="fas fa-envelope"></i></a>
+              class="hero-text-link">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/saksham-rajpoot-38043624b" target="_blank" rel="noopener noreferrer"
+              class="hero-text-link">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:sakshamrajpoot094@gmail.com" class="hero-text-link">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>sakshamrajpoot094@gmail.com</span>
+            </a>
           </div>
         </div>
-        <form class="contact-form glass-card animate-on-scroll" id="contactForm">
-          <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" placeholder="John Doe" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Your Email</label>
-            <input type="email" id="email" name="email" placeholder="john@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
-              required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
-      </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="footer">
+        <div class="hero-portrait-col">
+          <div class="portrait-frame">
+            <img src="assets/profile/saksham-rajpoot.webp" width="500" height="500" fetchpriority="high"
+              alt="Portrait of Saksham Rajpoot, Software Developer" class="portrait-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-muted" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 / Featured Work</span>
+          <h2 class="section-title" id="projects-heading">Engineering Projects &amp; Case Studies</h2>
+          <p class="section-subtitle">
+            Five verified software systems spanning Java Full Stack, AI/ML anomaly detection, offline-first Android
+            engineering, and full-stack web applications. Each card links to an architectural case study and source
+            repository.
+          </p>
+        </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects by engineering category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Projects (5)</button>
+          <button type="button" class="filter-btn" data-filter="full-stack" aria-pressed="false">Full Stack</button>
+          <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">AI / ML</button>
+          <button type="button" class="filter-btn" data-filter="cybersecurity"
+            aria-pressed="false">Cybersecurity</button>
+          <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false">IoT</button>
+        </div>
+        <p class="sr-only" id="filterStatus" aria-live="polite">Showing 5 projects</p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Sentrix IAM -->
+          <article class="project-card project-card-featured" data-categories="full-stack ai-ml cybersecurity">
+            <div class="project-media">
+              <img src="assets/projects/sentrix/dashboard.webp" width="1200" height="697" loading="lazy"
+                alt="Sentrix Security Console dashboard showing active agents, policies, evaluation activity, and risk index" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Java Full Stack &middot; AI/ML &middot; Cybersecurity</span>
+                <span class="status-badge status-info">Local / Docker Ready</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/sentrix-iam.html">Sentrix — Agentic Identity &amp; Access Management</a>
+              </h3>
+              <p class="project-desc">
+                An identity and access management platform designed for autonomous AI agents, combining RBAC/ABAC policy
+                enforcement, behavioral anomaly detection via LSTM Autoencoder and Isolation Forest, and real-time
+                WebSocket monitoring.
+              </p>
+              <p class="project-dist-note">
+                <strong>Deployment status:</strong> Docker Compose &amp; Render Blueprint configured; public live demo
+                unavailable.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">Java 21</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">React 19</li>
+                <li class="tag">FastAPI</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Redis</li>
+                <li class="tag">PyTorch</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/sentrix-iam.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/SakshamRajpoot10/Sentrix-IAM" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: StandUp -->
+          <article class="project-card" data-categories="mobile">
+            <div class="project-media">
+              <div class="mobile-showcase-stage">
+                <div class="device-frame-2d">
+                  <img src="assets/projects/standup/01-dashboard.webp" width="460" height="1024" loading="lazy"
+                    alt="StandUp Android accountability dashboard displaying 100% completion ring and weekly alarm metrics" />
+                </div>
+                <div class="device-frame-2d">
+                  <img src="assets/projects/standup/03-routines.webp" width="460" height="1024" loading="lazy"
+                    alt="StandUp routines and alarm screen with 30-second camera wake-up mission toggle" />
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Android &middot; Mobile Engineering</span>
+                <span class="status-badge status-warn">Store Review Pending</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/standup.html">StandUp — Habit Alarm &amp; Activity Tracker</a>
+              </h3>
+              <p class="project-desc">
+                An offline-first Android application combining native lock-screen AlarmManager services, 30-second
+                camera posture wake-up verification, hardware step-counter tracking, and a SQLite-backed habit streak
+                calendar.
+              </p>
+              <p class="project-dist-note">
+                <strong>Distribution:</strong> Submitted to PhonePe Appstore (Nov 22, 2026); review pending. Raw APKs
+                excluded from GitHub by policy.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">React Native</li>
+                <li class="tag">Expo</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Kotlin</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">Android AlarmManager</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/standup.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://sakshamrajpoot10.github.io/Growth-Streaks/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Official Website</a>
+                <a href="https://github.com/SakshamRajpoot10/Growth-Streaks" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Cloud Rasoi -->
+          <article class="project-card" data-categories="full-stack">
+            <div class="project-media">
+              <img src="assets/projects/cloud-rasoi/02-discovery.webp" width="1200" height="750" loading="lazy"
+                alt="Cloud Rasoi kitchen discovery view showing Haversine distance badges, category filters, and Veg Only toggle" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Java Full Stack &middot; E-Commerce</span>
+                <span class="status-badge status-info">Local Stack Verified</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/cloud-rasoi.html">Cloud Rasoi — Cloud Kitchen &amp; Food Ordering Platform</a>
+              </h3>
+              <p class="project-desc">
+                A responsive cloud kitchen discovery and ordering application featuring Haversine distance calculation,
+                dual kitchen/dish search, Veg/Non-Veg filtering, saved delivery addresses, and cart-to-checkout order
+                workflows.
+              </p>
+              <p class="project-dist-note">
+                <strong>Deployment status:</strong> Verified locally with Spring Boot &amp; H2 SQL; configured Vercel
+                preview URL currently returns 404.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">Java 17</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">React 19</li>
+                <li class="tag">Vite</li>
+                <li class="tag">REST APIs</li>
+                <li class="tag">H2 SQL</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/cloud-rasoi.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/SakshamRajpoot10/Cloud-Rasoi" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: EpiCare -->
+          <article class="project-card" data-categories="ai-ml iot mobile">
+            <div class="project-media">
+              <img src="assets/projects/epicare/roc-curve.webp" width="1200" height="774" loading="lazy"
+                alt="EpiCare ROC curve comparing XGBoost, Random Forest, KNN, Naive Bayes, SVM, and Logistic Regression on UCI EEG dataset" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">AI / ML &middot; IoT &middot; Healthcare Tech</span>
+                <span class="status-badge status-warn">Experimental Prototype</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/epicare.html">EpiCare — Epilepsy Monitoring System</a>
+              </h3>
+              <p class="project-desc">
+                An academic epilepsy monitoring prototype pairing an Android Java client, a Python Django prediction web
+                portal, and ML classifiers evaluated on 11,500 UCI EEG segments (98.18% validation accuracy with XGBoost
+                after resampling).
+              </p>
+              <p class="project-dist-note">
+                <strong>Scope note:</strong> Experimental ML benchmark on UCI EEG data; not clinically validated or
+                intended for medical diagnosis.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Django</li>
+                <li class="tag">XGBoost</li>
+                <li class="tag">Scikit-learn</li>
+                <li class="tag">Java (Android)</li>
+                <li class="tag">SQLite</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/epicare.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/SakshamRajpoot10/EPILEPSY-MONITORING-SYSTEM-EPICARE" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-secondary btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: LinguaLeap -->
+          <article class="project-card" data-categories="full-stack">
+            <div class="project-media">
+              <img src="assets/projects/lingualeap/01-homepage.webp" width="1200" height="697" loading="lazy"
+                alt="LinguaLeap language learning homepage showcasing 1-on-1 tutoring navigation and hero layout" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Full Stack &middot; Booking System</span>
+                <span class="status-badge status-success">Live Frontend Demo</span>
+              </div>
+              <h3 class="project-title">
+                <a href="projects/lingualeap.html">LinguaLeap — Language Learning &amp; Booking Platform</a>
+              </h3>
+              <p class="project-desc">
+                A role-based 1-on-1 language tutoring and slot-booking platform built during my Infoseeds internship,
+                featuring dedicated Student, Teacher, and Admin portals, calendar scheduling, study materials, and
+                MySQL-backed REST APIs.
+              </p>
+              <p class="project-dist-note">
+                <strong>Deployment status:</strong> React frontend live on Vercel; Express/MySQL backend requires active
+                hosted DB configuration for login flows.
+              </p>
+              <ul class="tag-list" aria-label="Primary technologies">
+                <li class="tag">React</li>
+                <li class="tag">Bootstrap</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Postman</li>
+              </ul>
+              <div class="project-actions">
+                <a href="projects/lingualeap.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://lingualeap-learning.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">Live Demo</a>
+                <a href="https://github.com/SakshamRajpoot10/Lingualeap" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Expertise Section -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 / Technical Expertise</span>
+          <h2 class="section-title" id="skills-heading">Engineering Stack &amp; Core Foundations</h2>
+          <p class="section-subtitle">
+            Skills grounded directly in my verified resume, academic coursework, and shipped project repositories.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Backend Development</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Java</li>
+              <li class="tag">Spring Boot</li>
+              <li class="tag">Spring Security</li>
+              <li class="tag">REST APIs</li>
+              <li class="tag">JPA / Hibernate</li>
+              <li class="tag">Node.js / Express</li>
+              <li class="tag">Django</li>
+              <li class="tag">Maven &amp; Gradle</li>
+            </ul>
+            <p class="skill-evidence">Demonstrated in: Sentrix IAM, Cloud Rasoi, LinguaLeap, EpiCare</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Frontend Development</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript (ES6+)</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">React</li>
+              <li class="tag">Vite</li>
+            </ul>
+            <p class="skill-evidence">Demonstrated in: Portfolio, Sentrix IAM, Cloud Rasoi, LinguaLeap</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Databases &amp; Caching</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">SQL</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">SQLite</li>
+              <li class="tag">H2</li>
+              <li class="tag">Redis</li>
+            </ul>
+            <p class="skill-evidence">Demonstrated in: Sentrix IAM, StandUp, Cloud Rasoi, LinguaLeap</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Mobile Development</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">React Native</li>
+              <li class="tag">Expo</li>
+              <li class="tag">Kotlin</li>
+              <li class="tag">Android Native</li>
+              <li class="tag">AlarmManager &amp; Sensors</li>
+            </ul>
+            <p class="skill-evidence">Demonstrated in: StandUp (Growth Streaks), EpiCare Android Client</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">AI &amp; Machine Learning</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">FastAPI</li>
+              <li class="tag">Scikit-learn</li>
+              <li class="tag">PyTorch</li>
+              <li class="tag">XGBoost</li>
+            </ul>
+            <p class="skill-evidence">Demonstrated in: Sentrix ML Service, EpiCare EEG Classification</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Tools, Infra &amp; CS Core</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">GitHub Actions</li>
+              <li class="tag">Docker</li>
+              <li class="tag">Postman</li>
+              <li class="tag">Vercel &amp; Render</li>
+              <li class="tag">OOP &amp; DSA</li>
+              <li class="tag">DBMS &amp; OS</li>
+              <li class="tag">Computer Networks</li>
+            </ul>
+            <p class="skill-evidence">Verified across B.Tech CSE curriculum and CI/CD project pipelines</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section class="section section-muted" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 / Experience</span>
+          <h2 class="section-title" id="experience-heading">Professional Experience</h2>
+          <p class="section-subtitle">
+            Verified industrial training and software development experience.
+          </p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role">Full Stack Developer Intern</h3>
+                <p class="experience-org">Infoseeds &middot; Summer Industrial Training Program</p>
+              </div>
+              <div class="experience-meta">
+                <span class="mono">Jun 2024 &ndash; Aug 2024</span>
+                <span>Delhi, India</span>
+              </div>
+            </div>
+            <p class="experience-summary">
+              Completed practical full-stack web development training (June 27 &ndash; August 10, 2024), building and
+              testing the LinguaLeap language tutoring and booking web platform in an agile team environment.
+            </p>
+            <ul class="bullet-list">
+              <li>Developed <strong>LinguaLeap</strong>, a full-stack language class booking application supporting
+                Student, Teacher, and Admin workflows.</li>
+              <li>Built responsive UI views with <strong>React.js</strong> and Bootstrap, integrated via Axios with
+                <strong>Node.js / Express.js</strong> RESTful APIs and a <strong>MySQL</strong> database.</li>
+              <li>Performed endpoint validation and integration testing across authentication, scheduling, and
+                data-retrieval APIs using <strong>Postman</strong>.</li>
+              <li>Served as <strong>Scrum Master</strong> for the development team, coordinating sprint tasks and
+                progress tracking in Jira and GitHub.</li>
+            </ul>
+            <ul class="tag-list" aria-label="Technologies used during internship">
+              <li class="tag">React.js</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">Express.js</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">Axios</li>
+              <li class="tag">Postman</li>
+              <li class="tag">Jira</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 / About</span>
+          <h2 class="section-title" id="about-heading">Engineering Background &amp; Focus</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              I am a 2025 Computer Science and Engineering graduate from Hindustan College of Science and Technology,
+              focused on Java Full Stack development, backend API design, and practical user-facing software.
+            </p>
+            <p>
+              My recent engineering work spans multi-service backend architectures using Spring Boot, PostgreSQL, and
+              Redis (<strong>Sentrix IAM</strong>, <strong>Cloud Rasoi</strong>), native-bridged offline-first Android
+              development in Kotlin and React Native (<strong>StandUp</strong>), and machine learning integration in
+              Python (<strong>FastAPI</strong>, <strong>XGBoost</strong>, <strong>PyTorch</strong>).
+            </p>
+            <p>
+              Alongside software development, I have led student teams as an internship Scrum Master and served as Chief
+              Organizer for <em>Gyan Jyoti 2024</em>, the annual techno-cultural fest at Hindustan College.
+            </p>
+          </div>
+
+          <div class="facts-grid">
+            <div class="fact-card">
+              <span class="fact-label">Location</span>
+              <span class="fact-value">Jhansi, Uttar Pradesh, India</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-label">Primary Focus</span>
+              <span class="fact-value">Java Full Stack &amp; Backend</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-label">Featured Projects</span>
+              <span class="fact-value">5 Documented Systems</span>
+            </div>
+            <div class="fact-card">
+              <span class="fact-label">Availability</span>
+              <span class="fact-value">Open for Full-Time / SDE Roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Verified Credentials -->
+    <section class="section section-muted" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 / Education &amp; Credentials</span>
+          <h2 class="section-title" id="education-heading">Academic Background</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="credential-card">
+            <div class="credential-top">
+              <span class="credential-date">2021 &ndash; 2025</span>
+              <span class="status-badge status-success">Graduated</span>
+            </div>
+            <h3 class="credential-title">B.Tech in Computer Science and Engineering</h3>
+            <p class="credential-org">Hindustan College of Science and Technology, Mathura</p>
+            <p class="credential-detail">CGPA: 6.1 &middot; Core coursework in DSA, OOP, DBMS, Operating Systems, and
+              Computer Networks.</p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-top">
+              <span class="credential-date">2019 &ndash; 2021</span>
+              <span class="status-badge status-info">Completed</span>
+            </div>
+            <h3 class="credential-title">Senior Secondary (Class XII)</h3>
+            <p class="credential-org">Modern Public School</p>
+            <p class="credential-detail">Percentage: 80%</p>
+          </article>
+        </div>
+
+        <div id="certifications" style="margin-top: 48px;">
+          <h3 class="section-title" style="font-size: 22px; margin-bottom: 18px;">Verified Training Credentials</h3>
+          <div class="credentials-grid">
+            <article class="credential-card">
+              <div class="credential-top">
+                <span class="credential-date">Issued Aug 27, 2024</span>
+                <span class="mono" style="font-size: 12px; color: var(--muted);">ID: info/j-in0a024/6</span>
+              </div>
+              <h4 class="credential-title">Full Stack Web Development — Proficiency Certificate</h4>
+              <p class="credential-org">Infoseeds (Delhi, India)</p>
+              <p class="credential-detail">Practical summer industrial training completed June 27 &ndash; August 10,
+                2024 covering React.js, Node.js, and MySQL.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">06 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Get In Touch</h2>
+          <p class="section-subtitle">
+            I am open to entry-level Software Developer and Java Full Stack opportunities. Reach out directly via email
+            or connect through GitHub and LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div>
+              <h3>Direct Email</h3>
+              <p>
+                Copy my email address or launch your default mail client to compose a message directly.
+              </p>
+            </div>
+            <div>
+              <div class="email-row">
+                <span class="email-address" id="emailAddress">sakshamrajpoot094@gmail.com</span>
+                <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn"
+                  data-email="sakshamrajpoot094@gmail.com">
+                  Copy Email
+                </button>
+                <a href="mailto:sakshamrajpoot094@gmail.com?subject=Software%20Developer%20Opportunity"
+                  class="btn btn-primary btn-sm">
+                  Compose Email
+                </a>
+              </div>
+              <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite" style="margin-top: 8px;"></p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div>
+              <h3>Professional Profiles</h3>
+              <p>Inspect source repositories, resume history, and work updates.</p>
+            </div>
+            <div class="channel-list">
+              <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
+                class="channel-link">
+                <span class="channel-left">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>
+                    <span class="channel-name">GitHub</span>
+                    <span class="channel-handle">github.com/SakshamRajpoot10</span>
+                  </span>
+                </span>
+                <span class="mono" style="font-size: 12px; color: var(--accent);">Visit &rarr;</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/saksham-rajpoot-38043624b" target="_blank" rel="noopener noreferrer"
+                class="channel-link">
+                <span class="channel-left">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                  <span>
+                    <span class="channel-name">LinkedIn</span>
+                    <span class="channel-handle">saksham-rajpoot-38043624b</span>
+                  </span>
+                </span>
+                <span class="mono" style="font-size: 12px; color: var(--accent);">Connect &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
+      <div class="footer-top">
         <div class="footer-brand">
-          <span class="footer-logo-text gradient-text">SR</span>
-          <p>Crafted with <span class="heart">❤️</span> by Saksham Rajpoot</p>
+          <span class="footer-name">Saksham Rajpoot</span>
+          <span class="footer-note">Software Developer &middot; Java Full Stack &middot; Jhansi, India</span>
         </div>
-        <div class="footer-links">
-          <a href="#hero">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-socials">
-          <a href="https://www.linkedin.com/in/saksham-rajpoot-38043624b" target="_blank" rel="noopener noreferrer"
-            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://github.com/SakshamRajpoot10?tab=repositories" target="_blank" rel="noopener noreferrer"
-            aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="mailto:sakshamrajpoot094@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Saksham Rajpoot. All rights reserved.</p>
+        <span>&copy; 2026 Saksham Rajpoot. Built with semantic HTML, CSS, and vanilla JavaScript.</span>
+        <span>Hosted on GitHub Pages</span>
       </div>
     </div>
   </footer>
 
-  <!-- Back to Top -->
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fas fa-chevron-up"></i>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
   </button>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 
 </html>
